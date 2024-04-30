@@ -834,7 +834,7 @@ word-wrap:break-word'>
 Name | Sai Srikar Miriyala | Sowmya Reddy Allugari | Lakshmi Pravallika Bhupathi | Nishchala Namburi | Yaswanth Kanakala | Uday Kiran Reddy Devarapally
 -- | -- | -- | -- | -- | -- | --
 Role | Project Manager | System Analyst | QA Tester | Business Analyst | Developer | Developer
-GitHub Link | srikarmiriyala |   |   |   |   |  
+GitHub Link | [srikarmiriyala](https://github.com/srikarmiriyala) |   |   |   |   |  
 GitHub UserName | srikarmiriyala |   |   |   |   |  
 Strengths and Interest | I have proficient abilities in developing applications   with Java Framework Technologies like Java, Spring, Spring Boot and JDBC. I   have work experience working in the Insurance domain and although my current   focus lies in backend programming, I aim to transition into a full-stack Cloud   Java engineer role. To pursue this goal, I am eager to explore cloud   technologies and Python for future career prospects.   Top of Form |   |   |   |   |  
 
