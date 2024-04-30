@@ -831,12 +831,12 @@ word-wrap:break-word'>
 <!--StartFragment-->
 
 
-Name | Sai Srikar Miriyala | Sowmya Reddy Allugari | Lakshmi Pravallika Bhupathi | Nishchala Namburi | Yaswanth Kanakala | Uday Kiran Reddy Devarapally
+Name | Sai Srikar Miriyala | Sowmya Reddy Allugari | Lakshmi Pravallika Bhupathi | Nishchala Namburi | Yaswanth Kanakala | Udaykiranreddy Devarapally
 -- | -- | -- | -- | -- | -- | --
 Role | Project Manager | System Analyst | QA Tester | Business Analyst | Developer | Developer
-GitHub Link | [srikarmiriyala](https://github.com/srikarmiriyala) |   |   | [Nishchala03](https://github.com/Nishchala03) |   |  
-GitHub UserName | srikarmiriyala |   |   | Nishchala03 |   |  
-Strengths and Interest | I have proficient abilities in developing applications   with Java Framework Technologies like Java, Spring, Spring Boot and JDBC. I   have work experience working in the Insurance domain and although my current   focus lies in backend programming, I aim to transition into a full-stack Cloud   Java engineer role. To pursue this goal, I am eager to explore cloud   technologies and Python for future career prospects.   Top of Form |   |   | I have strong analytical and problem-solving abilities, and I can interact with others comfortably thanks to my communication skills. My inherent drive to learn and experiment with new technology comes from my self-motivation. I welcome difficulties because they foster a healthy sense of competition in me. I've completed internships where I developed my technical knowledge in cyber security and data analysis.  |   |  
+GitHub Link | [srikarmiriyala](https://github.com/srikarmiriyala) |   |   | [Nishchala03](https://github.com/Nishchala03) |   |  [S567161](https://github.com/S567161)
+GitHub UserName | srikarmiriyala |   |   | Nishchala03 |   |  S567161
+Strengths and Interest | I have proficient abilities in developing applications   with Java Framework Technologies like Java, Spring, Spring Boot and JDBC. I   have work experience working in the Insurance domain and although my current   focus lies in backend programming, I aim to transition into a full-stack Cloud   Java engineer role. To pursue this goal, I am eager to explore cloud   technologies and Python for future career prospects.   Top of Form |   |   | I have strong analytical and problem-solving abilities, and I can interact with others comfortably thanks to my communication skills. My inherent drive to learn and experiment with new technology comes from my self-motivation. I welcome difficulties because they foster a healthy sense of competition in me. I've completed internships where I developed my technical knowledge in cyber security and data analysis.  |   | My strongest asset is my ability to tackle complex difficulties, which I have developed during many hours of troubleshooting coding puzzles. I am skilled at analyzing problems from the real world and developing sophisticated solutions since I have a thorough understanding of complicated algorithms and data structures. My ability to solve problems goes beyond just writing code; it's a way of thinking that inspires me to be creative and develop solutions that have an influence on both customers and users.
 
 
 
