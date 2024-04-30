@@ -1,1 +1,1 @@
-Welcome to the GDPProject-02 wiki!
+Welcome to the GDP Team-02!
