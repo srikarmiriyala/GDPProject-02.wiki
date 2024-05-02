@@ -3,3 +3,5 @@ Welcome to the GDPProject-02 wiki!
 [About the Developers](https://github.com/srikarmiriyala/GDPProject-02/wiki/About-the-Developers)
 
 [Problem Statement](https://github.com/srikarmiriyala/GDPProject-02/wiki/Problem-Statement)
+
+[Meeting of Minutes](https://github.com/srikarmiriyala/GDPProject-02/wiki/Client-Meeting-1)
