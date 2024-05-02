@@ -8,14 +8,16 @@
 
 * **Explore Your Destination:** Detailed travel guides that provide details on nearby landmarks, attractions, and services. 
 
-* Booking Interface: The app's booking interface for hotels, airlines, and other modes of transportation is smooth. Real-time booking of flights and accommodations through integration with travel APIs. 
+* **Booking Interface:** The app's booking interface for hotels, airlines, and other modes of transportation is smooth. Real-time booking of flights and accommodations through integration with travel APIs. 
 
-* Performance optimization and offline compatibility: Poor connectivity and offline usage compatibility. Device performance and energy efficiency are optimized to guarantee a seamless user experience. 
+* **Performance optimization and offline compatibility:** Poor connectivity and offline usage compatibility. Device performance and energy efficiency are optimized to guarantee a seamless user experience.
 
-* Functionality on the backend: Account management and user authentication for safe access. User preferences, reservations, and itinerary data are stored and retrieved. Real-time booking and data retrieval through integration with external travel APIs.  
+* **Battery & Device Optimization:** Ensure the app consumes minimal battery and runs smoothly on all devices through code optimization, reducing background processes, and efficient data caching. This enhances user experience by preventing excessive battery drain and sluggish performance.
 
-* Security Measures: Security precautions include safeguarding user authentication and securing private travel information. Sensitive payment and reservation data encryption. Safeguarding user accounts from unwanted access. 
+* **Functionality on the backend:** Account management and user authentication for safe access. User preferences, reservations, and itinerary data are stored and retrieved. Real-time booking and data retrieval through integration with external travel APIs.  
 
-* Database: Making use of a NoSQL or SQL database to store and retrieve data efficiently. By putting these features into place, TravelBuddy hopes to solve the problems and inefficiencies that exist in the trip planning process and give users a smooth and pleasurable travel planning experience. 
+* **Security Measures:** Security precautions include safeguarding user authentication and securing private travel information. Sensitive payment and reservation data encryption. Safeguarding user accounts from unwanted access. 
+
+* **Database:** Making use of a NoSQL or SQL database to store and retrieve data efficiently. By putting these features into place, TravelBuddy hopes to solve the problems and inefficiencies that exist in the trip planning process and give users a smooth and pleasurable travel planning experience. 
 
 Through the integration of these features, TravelBuddy seeks to deliver users a smooth and pleasurable travel planning journey, effectively tackling existing obstacles and inefficiencies within the trip planning process.
