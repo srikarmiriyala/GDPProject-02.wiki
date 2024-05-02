@@ -10,7 +10,7 @@
 
 * **Explore Your Destination:** Detailed travel guides that provide details on nearby landmarks, attractions, and services. 
 
-* **Booking Interface:** The app's booking interface for hotels, airlines, and other modes of transportation is smooth. Real-time booking of flights and accommodations through integration with travel APIs. 
+* **Booking Interface:** The app's booking interface enables smooth real-time booking for trips through integration with travel APIs. 
 
 * **Functionality on the backend:** Account management and user authentication for safe access. User preferences, reservations, and itinerary data are stored and retrieved. Real-time booking and data retrieval through integration with external travel APIs.  
 
