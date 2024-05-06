@@ -1,6 +1,6 @@
 # Non‐functional Requirements:
 
-* Ensure fast performance for actions like searches and bookings, completing them in seconds.
+* Ensure robust performance for actions like searches and bookings, completing them in seconds.
 * Design an intuitive and user-friendly interface to enable efficient navigation without extensive training.
 * Make the application compatible with various devices and operating systems, ensuring consistent performance across different browsers.
 * Develop the system using modular and well-documented code for easy maintenance and updates.
