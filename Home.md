@@ -11,3 +11,5 @@ Welcome to the GDPProject-02 wiki!
 [Functional Requirements](https://github.com/srikarmiriyala/GDPProject-02/wiki/Functional-Requirements)
 
 [Non-functional Requirements](https://github.com/srikarmiriyala/GDPProject-02/wiki/Non%E2%80%90functional-Requirements-List)
+
+[Use Cases (Iteration-1)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Use-Cases-(Iteration-1))
