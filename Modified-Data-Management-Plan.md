@@ -90,4 +90,4 @@
 8. **Search and Filter Functionality:**
    - Utilize stored destination and flight data for search and filter functionality for flight options.
 
-![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/ERDiagram.jpeg)
+![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/ERDiagram_Modified.jpeg)
