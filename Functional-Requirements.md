@@ -5,7 +5,7 @@
 * Provide tools for planning and selecting destinations, dates, and flight options.
 * Offer interactive maps and flight itinerary creation features.
 * Present detailed flight guides for exploring destinations and airlines.
-* Facilitate real-time booking for flights through integration with airline APIs.
+* Facilitate real-time booking for flights through integration with airline APIs and confirm payment.
 * Display flight details and schedules in a calendar view to aid in planning.
 * Store and retrieve user data, including preferences, flight reservations, and itineraries, securely.
 * Ensure a clean and intuitive user interface for seamless navigation and flight management.
