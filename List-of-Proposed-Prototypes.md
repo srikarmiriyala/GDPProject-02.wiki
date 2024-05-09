@@ -1,37 +1,28 @@
 # List of Proposed Prototypes for Travel Buddy System
 
-1. **Prototype for User Registration and Profile Creation:**
-   - Develop a registration form including fields for username, password, email, and role selection.
-   - Implement validation for email format and password strength.
-   - Create interfaces for users to manage their profiles and for admins to oversee user accounts.
+1. **User Registration Prototype:**
+   - Prototype for user registration and profile creation, including input fields for email, password, name, and date of birth. It should demonstrate the validation of input data and provide feedback upon successful registration.
 
-2. **Prototype for Trip Planning Interface:**
-   - Build a feature enabling users to select destinations, dates, and activities.
-   - Include interactive maps and tools for creating itineraries.
-   - Allow customization of trip preferences and offer personalized recommendations.
-   - Integrate a calendar view for displaying trip details.
+2. **Travel Preferences Customization Prototype:**
+   - Prototype showcasing the customization of travel preferences, particularly focusing on seating preferences. It should allow users to access their profile settings, update seating preferences, and receive confirmation upon successful customization.
 
-3. **Prototype for Destination Exploration:**
-   - Provide travel guides with detailed information on landmarks and services.
-   - Include reviews, ratings, and recommendations for destination attractions.
+3. **Trip Planning and Destination Selection Prototype:**
+   - Prototype for trip planning and destination selection, featuring input fields for destination, dates, and budget. It should present various destination and flight options based on user preferences, allowing users to select their itinerary and receive confirmation upon selection.
 
-4. **Prototype for Booking Interface:**
-   - Develop interfaces for booking flights, hotels, and transportation.
-   - Integrate travel APIs for real-time booking and availability checks.
-   - Display confirmation and booking details upon successful reservation.
+4. **Interactive Map Exploration Prototype:**
+   - Prototype demonstrating interactive map exploration, providing real-time information and recommendations based on user inputs such as destinations and preferences. It should display an interactive map with relevant data and recommendations for user exploration.
 
-5. **Prototype for Backend Functionality:**
-   - Implement secure user authentication and account management.
-   - Enable storage and retrieval of trip data and preferences.
-   - Integrate third-party travel APIs for seamless booking.
-   - Ensure database security and backup mechanisms.
+5. **Flight Booking and Payment Prototype:**
+   - Prototype for flight booking and payment, allowing users to search for flights, select options, and complete the booking process. It should include input fields for destination, dates, preferences, and payment information, providing confirmation upon successful booking and payment.
 
-6. **Prototype for Security Measures:**
-   - Encrypt sensitive booking and payment information.
-   - Implement safeguards against unauthorized access to user accounts and data.
-   - Ensure privacy and confidentiality of user information.
+6. **Calendar View and Itinerary Management Prototype:**
+   - Prototype showcasing calendar view and itinerary management, enabling users to view their travel itineraries, synchronize data, and receive notifications. It should populate a calendar with itinerary details and provide notifications for upcoming trips.
 
-7. **Prototype for User Interface:**
-   - Design a user-friendly interface with intuitive navigation.
-   - Include search and filter functionality for task lists.
-   - Ensure consistent data synchronization across platforms.
+7. **Secure Data Storage and Retrieval Prototype:**
+   - Prototype demonstrating secure data storage and retrieval, ensuring the confidentiality and integrity of user data. It should securely store and retrieve user profiles, preferences, and bookings, providing confirmation of secure storage and retrieval processes.
+
+8. **Intuitive User Interface Prototype:**
+   - Prototype focusing on designing an intuitive user interface based on UX principles. It should feature user-friendly interface elements, compatibility across devices, and responsiveness to user interactions.
+
+9. **Flight Options Filtering Prototype:**
+   - Prototype allowing users to search and filter flight options based on criteria such as airline, time, and price. It should retrieve and display filtered options for user selection, providing a seamless filtering experience.
