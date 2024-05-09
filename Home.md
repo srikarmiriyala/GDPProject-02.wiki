@@ -18,4 +18,6 @@ Welcome to the GDPProject-02 wiki!
 
 [Data Management Plan (Iteration-1)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Data-Management-Plan)
 
+[Modified Use Cases](https://github.com/srikarmiriyala/GDPProject-02/wiki/Modified-Use-Cases-(Iteration-1))
+
 [Modified Data Management Plan](https://github.com/srikarmiriyala/GDPProject-02/wiki/Modified-Data-Management-Plan)
