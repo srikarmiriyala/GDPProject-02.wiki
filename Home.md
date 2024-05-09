@@ -16,4 +16,4 @@ Welcome to the GDPProject-02 wiki!
 
 [Proposed Prototypes](https://github.com/srikarmiriyala/GDPProject-02/wiki/List-of-Proposed-Prototypes)
 
-[Data Management Plan (Iteration-1)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Data-Management-Plan-(Iteration-1))
+[Data Management Plan (Iteration-1)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Data-Management-Plan)
