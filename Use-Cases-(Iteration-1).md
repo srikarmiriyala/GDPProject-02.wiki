@@ -1,141 +1,83 @@
 # Use Cases (Iteration 1) for Travel Buddy System
 
-**Use Case 1: User Registration**
-**Accomplish:** Allow users to register on the TravelBuddy platform and receive confirmation of successful registration.
+**Use Case 1: User Registration and Profile Creation**
 
-**Functionality:**
-- Users input registration information: name, email, password.
-- System validates and securely stores user credentials.
-- Upon successful registration, users receive a confirmation email.
+- **Functionality:**
+  - Collect registration details: email, password, personal info.
+  - Grant access to personalized dashboards.
+- **Input:** User details: email, password, name, DOB.
+- **Execution:** Validate and securely store data.
+- **Output:** Confirmation of successful registration, access to dashboard.
 
-**Input:**
-- User-provided information: name, email, password.
+**Use Case 2: Travel Preferences Customization**
 
-**Input Execution:**
-- Validate user-provided information.
-- Securely store user credentials.
-- Send confirmation email to the user's provided email address.
+- **Functionality:**
+  - Access profile settings to customize preferences.
+  - Securely save and update preferences.
+- **Input:** User preferences for seating.
+- **Execution:** Save preferences securely.
+- **Output:** Confirmation of successful customization.
 
-**Output:**
-- Confirmation of successful registration.
-- Email sent to the user with registration confirmation.
+**Use Case 3: Trip Planning and Destination Selection**
 
-**Use Case 2: Customize Travel Preferences**
-**Accomplish:** Enable users to customize their travel preferences for better trip planning.
+- **Functionality:**
+  - Accept user input for destination, dates, budget.
+  - Present destination, flight options.
+- **Input:** User preferences: destination, dates, budget.
+- **Execution:** Retrieve and present relevant options.
+- **Output:** Present various options, confirm selected itinerary.
 
-**Functionality:**
-- Users access profile settings.
-- Users customize preferences for destinations, activities, and dates.
-- Changes to preferences are saved for future reference.
+**Use Case 4: Interactive Map Exploration**
 
-**Input:**
-- User navigation to profile settings.
-- Selection of preferences for destinations, activities, and dates.
+- **Functionality:**
+  - Grant access to interactive maps.
+  - Offer real-time info and recommendations.
+- **Input:** User inputs: destinations, preferences.
+- **Execution:** Retrieve data, present interactive map.
+- **Output:** Display interactive map with recommendations.
 
-**Input Execution:**
-- Provide interface for users to access profile settings.
-- Allow users to select and customize preferences.
-- Save customized preferences securely.
+**Use Case 5: Flight Booking and Payment**
 
-**Output:**
-- Confirmation of saved changes to travel preferences.
+- **Functionality:**
+  - Allow flight search, selection, booking, payment.
+- **Input:** Destination, dates, preferences, payment info.
+- **Execution:** Retrieve flights, process booking, payment.
+- **Output:** Confirmation of successful booking, receipt.
 
-**Use Case 3: Plan Trip**
-**Accomplish:** Allow users to plan their trips by selecting destinations, dates, and activities.
+**Use Case 6: Calendar View and Itinerary Management**
 
-**Functionality:**
-- Users start trip planning process.
-- Selection of destinations, dates, and activities for the trip.
-- Creation of itinerary based on user selections.
+- **Functionality:**
+  - Grant access to calendar view of itineraries.
+  - Synchronize data, provide notifications.
+- **Input:** Itinerary details.
+- **Execution:** Populate calendar, issue notifications.
+- **Output:** Display itinerary with notifications.
 
-**Input:**
-- User initiation of trip planning.
-- Selection of destinations, dates, and activities.
+**Use Case 7: Secure Data Storage and Retrieval**
 
-**Input Execution:**
-- Provide interface for users to initiate trip planning.
-- Allow users to select destinations, dates, and activities.
-- Generate itinerary based on user selections.
+- **Functionality:**
+  - Securely store, retrieve user data.
+- **Input:** User data: profile, preferences, bookings.
+- **Execution:** Implement secure storage, retrieval.
+- **Output:** Confirmation of secure storage, retrieval.
 
-**Output:**
-- Display of trip itinerary with selected destinations, dates, and activities.
+**Use Case 8: Intuitive User Interface**
 
-**Use Case 4: Book Flight**
-**Accomplish:** Enable users to book flights for their trips through the TravelBuddy platform.
+- **Functionality:**
+  - Design user-friendly interface.
+  - Ensure compatibility, responsiveness.
+- **Input:** User interactions.
+- **Execution:** Design based on UX principles.
+- **Output:** Present user-friendly interface.
 
-**Functionality:**
-- Users enter trip details: departure city, destination city, departure date, return date.
-- Selection of preferred flight from available options.
-- Input of passenger details and confirmation of booking.
+**Use Case 9: Flight Options Filtering**
 
-**Input:**
-- User-provided trip details: departure city, destination city, dates.
-- Selection of preferred flight.
-- Input of passenger details.
+- **Functionality:**
+  - Allow search, filter flights by criteria.
+- **Input:** Search criteria: airline, time, price.
+- **Execution:** Retrieve, filter options.
+- **Output:** Display filtered options for selection.
 
-**Input Execution:**
-- Validation and confirmation of trip details.
-- Display available flight options based on user input.
-- Collection of passenger information and confirmation of booking.
-
-**Output:**
-- Confirmation email with flight details sent to the user.
-
-**Use Case 5: Make Payment for Trip**
-**Accomplish:** Allow users to make payments for their trip bookings securely through the TravelBuddy platform.
-
-**Functionality:**
-- Users select preferred payment method.
-- Input of payment details: card information, billing address.
-- Confirmation and processing of payment transaction.
-
-**Input:**
-- User-selected payment method.
-- Payment details: card information, billing address.
-
-**Input Execution:**
-- Securely process payment transaction.
-- Confirmation of successful payment.
-
-**Output:**
-- Confirmation email with payment receipt sent to the user.
-
-**Use Case 6: View Trip Details**
-**Accomplish:** Enable users to view their trip details and schedules in a calendar view for better planning.
-
-**Functionality:**
-- Users access trip itinerary section.
-- Selection of calendar view to see trip details and schedules.
-- Review of trip itinerary including flights, accommodations, and activities.
-
-**Input:**
-- User navigation to trip itinerary section.
-- Selection of calendar view.
-
-**Input Execution:**
-- Provide interface for users to access trip itinerary.
-- Display trip details and schedules in calendar view.
-- Allow users to review itinerary components.
-
-**Output:**
-- Trip details and schedules displayed in calendar view for user review.
-
-**Use Case 7: Store and Retrieve User Data**
-**Accomplish:** Ensure secure storage and retrieval of user data, including preferences, reservations, and itineraries.
-
-**Functionality:**
-- System securely stores user preferences, reservations, and itineraries in the database.
-- Retrieval of user data as needed for trip planning and management.
-
-**Input:**
-- User data: preferences, reservations, itineraries.
-
-**Input Execution:**
-- Secure storage of user data in the database.
-- Efficient retrieval of user data when required.
-
-**Output:**
-- Secure storage and retrieval of user data for trip planning and management.
 
 
 These use cases cover various functionalities of the TravelBuddy platform, from user registration to trip planning, booking, payment, and data management.
