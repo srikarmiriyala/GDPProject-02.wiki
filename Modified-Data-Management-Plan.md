@@ -40,6 +40,7 @@
 8. **Payment**
    - **PaymentID** (PK): Primary key, unique identifier for each payment.
    - **BookingID** (FK): Foreign key linking to the booking.
+   - **FlightID** (FK): Foreign key linking to the flights.
    - **Amount, PaymentDate, PaymentMethod**: Details about the transaction.
  
 ### Relationships between Tables:
