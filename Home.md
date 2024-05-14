@@ -23,3 +23,5 @@ Welcome to the GDPProject-02 wiki!
 [Modified Data Management Plan](https://github.com/srikarmiriyala/GDPProject-02/wiki/Modified-Data-Management-Plan)
 
 [Functional Requirements List (Iteration 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Functional-Requirements-List-(Iteration-2))
+
+[List of Proposed Prototypes Iteration 2](https://github.com/srikarmiriyala/GDPProject-02/wiki/List-of-Proposed-Prototypes-Iteration-2)
