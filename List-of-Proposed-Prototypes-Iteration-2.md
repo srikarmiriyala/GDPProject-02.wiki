@@ -26,3 +26,6 @@
 
 9. **Flight Options Filtering Prototype:**
    - Prototype allowing users to search and filter flight options based on criteria such as airline, time, and price. It should retrieve and display filtered options for user selection, providing a seamless filtering experience.
+
+10. **Travel Checklist Generator Prototype:**
+    - Prototype generating personalized travel checklists based on the user's destination, travel dates, and preferences. It should provide suggestions for essential items to pack, documents to carry, and tasks to complete before the trip.
