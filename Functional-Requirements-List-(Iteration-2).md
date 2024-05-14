@@ -10,6 +10,7 @@
 * Store and retrieve user data, including preferences, flight reservations, and itineraries, securely.
 * Ensure a clean and intuitive user interface for seamless navigation and flight management.
 * Offer search and filter functionality for flight options.
+* Offer a built-in checklist feature to help users pack and prepare for their trips, including essential items and documents.
 
 **The system SHOULD:**
 * Synchronize user data across platforms in real-time for consistency.
@@ -19,3 +20,5 @@
 * Enable collaboration among users by allowing sharing updates and comments on flight plans.
 * Set deadlines for flight booking tasks based on user input.
 * Send reminders to users about upcoming flight deadlines.
+* Integrate weather forecast data for selected destinations to help users plan their trips accordingly.
+* Provide tools for users to set and track their travel budgets, including expenses for flights, accommodations, and activities.
