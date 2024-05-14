@@ -1,7 +1,5 @@
 # Functional Requirements for Travel Buddy (Iteration 2):
 
-# Functional Requirements for Travel Buddy:
-
 **The system SHALL:**
 * Allow users to register and create profiles.
 * Provide tools for planning and selecting destinations, dates, and flight options.
