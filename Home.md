@@ -29,3 +29,5 @@ Welcome to the GDPProject-02 wiki!
 [Use Cases (Iteration 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Use-Cases-(Iteration-2))
 
 [Problem Statement (Draft 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Problem-Statement-(Draft-2))
+
+[Data Management Plan (Iteration 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Data-Management-Plan-(Iteration-2))
