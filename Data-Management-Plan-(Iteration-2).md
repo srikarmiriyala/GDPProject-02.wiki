@@ -42,6 +42,13 @@
    - **BookingID** (FK): Foreign key linking to the booking.
    - **FlightID** (FK): Foreign key linking to the flights.
    - **Amount, PaymentDate, PaymentMethod**: Details about the transaction.
+9. **Packing Checklist**
+   - **ChecklistID** (PK): A unique identifier for each checklist.
+   - **TripID** (FK): Foreign key linking to the Trip entity to associate the checklist with a specific trip.
+   - **UserID** (FK): Foreign key linking to the User entity, indicating which user the checklist belongs to.
+   - **ItemName**: Name of the item to be packed (e.g., passport, clothes).
+   - **Status**: Indicates whether the item has been packed ('packed') or not ('unpacked').
+
  
 ### Relationships between Tables:
  
@@ -53,6 +60,8 @@
 - **User to Review**: One-to-Many (A user can write multiple reviews on different trips).
 - **Trip to Review**: One-to-Many (A trip can receive multiple reviews from different users).
 - **Booking to Payment**: One-to-One (Typically, each booking results in a single payment transaction, although this could vary based on business rules).
+-**Packing Checklist to User**: One-to-Many (Each user can have multiple packing checklists, one for each trip).
+-**Packing Checklist to Trip**: One-to-Many (Each trip can have its own packing checklist).
 
 ### **Initial Security Measures:**
 
@@ -90,5 +99,7 @@
 
 8. **Search and Filter Functionality:**
    - Utilize stored destination and flight data for search and filter functionality for flight options.
+9. **Packing Checklist:**
+   -Store user-specific packing checklists, integrate with trip profiles, and enable user interaction for adding, editing, and syncing essential travel items and documents.
 
 ![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/ERDiagram_Modified.jpeg)
