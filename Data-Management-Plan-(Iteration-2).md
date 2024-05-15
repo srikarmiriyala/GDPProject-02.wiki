@@ -1,29 +1,58 @@
-# Data Management Plan (Iteration 2):
+## Data Management Plan for Flight Buddy:
 
-### **Data Management Plan for Flight Buddy:**
+### Summary of Data to Store:
 
-### **Relationships Between Tables:**
-
-1. **User to Booking: One-to-Many**
-    * This relationship is appropriate as a single user can make multiple bookings (trips, flights).
-
-2. **Booking to Trip: Many-to-One**
-    * Each booking can include one or potentially no trips (in case of standalone flight bookings). This should possibly be a One-to-Zero-or-One relationship if bookings can exist without a trip (just a flight).
-
-3. **Booking to Flight: Many-to-One**
-    * Each booking can include one or potentially no flights (in case of standalone trip bookings). Similar to trips, this should possibly be a One-to-Zero-or-One relationship if bookings can exist without a flight.
-
-4. **Trip to Destination: Many-to-One**
-    * Many trips can go to the same destination. This relationship correctly implies that a destination can host multiple trips, which is typical in travel apps.
-
-5. **Booking to Payment: One-to-One**
-    * Typically, each booking would have a single payment associated with it. However, if partial payments or multiple payment methods per booking are allowed, this might need to be changed to One-to-Many.
-
-6. **User to Review: One-to-Many**
-    * A user can write multiple reviews, but each review is associated with only one user. This is accurate for user-generated content.
-
-7. **Trip to Review: One-to-Many**
-    * A trip can have multiple reviews from different users. This relationship is appropriate for collecting feedback on specific trips.
+**Entities and Their Attributes:**
+ 
+1. **User**
+   - **UserID** (PK): Primary key, unique identifier for each user.
+   - **Name, Email, Password, Phone**: Basic user information for account management and contact.
+ 
+2. **Destination**
+   - **DestinationID** (PK): Primary key, unique identifier for each destination.
+   - **Name, Description, Country**: Information about each travel destination.
+ 
+3. **Trip**
+   - **TripID** (PK): Primary key, unique identifier for each trip.
+   - **DestinationID** (FK): Foreign key linking to the destination.
+   - **StartDate, EndDate**: The duration of the trip.
+   - **Field**: Additional details or specific field related to the trip (purpose might need clarification).
+ 
+4. **Bookings**
+   - **BookingID** (PK): Primary key, unique identifier for each booking.
+   - **UserID, TripID, FlightID** (FKs): Foreign keys linking to the user, trip, and flight respectively.
+   - **BookingDate, Status**: Date of booking and current status (e.g., confirmed, canceled).
+ 
+5. **Flight**
+   - **FlightID** (PK): Primary key, unique identifier for each flight.
+   - **Airline, DepartureTime, ArrivalTime, DepartureAirport, ArrivalAirport, Price**: Details about the flight schedule and pricing.
+ 
+6. **Activity**
+   - **ActivityID** (PK): Primary key, unique identifier for each activity.
+   - **DestinationID** (FK): Foreign key linking to the destination.
+   - **Name, Description, Type**: Details about the activity available at a destination.
+ 
+7. **Review**
+   - **ReviewID** (PK): Primary key, unique identifier for each review.
+   - **UserID, TripID** (FKs): Foreign keys linking to the user and trip.
+   - **Rating, Comments, Date**: User feedback about a trip.
+ 
+8. **Payment**
+   - **PaymentID** (PK): Primary key, unique identifier for each payment.
+   - **BookingID** (FK): Foreign key linking to the booking.
+   - **FlightID** (FK): Foreign key linking to the flights.
+   - **Amount, PaymentDate, PaymentMethod**: Details about the transaction.
+ 
+### Relationships between Tables:
+ 
+- **User to Bookings**: One-to-Many (A user can have multiple bookings).
+- **Trip to Bookings**: One-to-Many (A trip can have multiple bookings associated with it, possibly representing different users or different aspects like flights and accommodations).
+- **Flight to Bookings**: One-to-Many (A flight can be part of multiple bookings).
+- **Destination to Trip**: One-to-Many (A destination can host multiple trips).
+- **Destination to Activity**: One-to-Many (A destination can offer multiple activities).
+- **User to Review**: One-to-Many (A user can write multiple reviews on different trips).
+- **Trip to Review**: One-to-Many (A trip can receive multiple reviews from different users).
+- **Booking to Payment**: One-to-One (Typically, each booking results in a single payment transaction, although this could vary based on business rules).
 
 ### **Initial Security Measures:**
 
@@ -62,4 +91,4 @@
 8. **Search and Filter Functionality:**
    - Utilize stored destination and flight data for search and filter functionality for flight options.
 
-![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/ERDiagram.jpeg)
+![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/ERDiagram_Modified.jpeg)
