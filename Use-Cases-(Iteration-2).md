@@ -78,7 +78,16 @@
 - **Execution:** Retrieve, filter options.
 - **Output:** Display filtered options for selection.
 
+# Use Case: Trip Packing Checklist
 
+## Functionality:
+Provide users with a built-in checklist feature to assist in packing and preparing for trips, ensuring they include essential items and documents.
+## Input:
+User creates and customizes a packing checklist with necessary items and documents (e.g., passport, tickets, clothing, toiletries, chargers).
+## Execution:
+The system securely saves the user's checklist. Users can access, update, and check off items as they pack, ensuring they do not forget anything.
+## Output:
+Confirmation of the successfully saved checklist, along with notifications for each item checked off, indicating it has been packed.
 
 These use cases cover various functionalities of the TravelBuddy platform, from user registration to trip planning, booking, payment, and data management.
 
