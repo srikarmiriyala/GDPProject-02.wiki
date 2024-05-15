@@ -99,6 +99,7 @@
 
 8. **Search and Filter Functionality:**
    - Utilize stored destination and flight data for search and filter functionality for flight options.
+
 9. **Packing Checklist:**
    -Store user-specific packing checklists, integrate with trip profiles, and enable user interaction for adding, editing, and syncing essential travel items and documents.
 
