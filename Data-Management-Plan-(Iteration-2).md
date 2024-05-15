@@ -60,8 +60,8 @@
 - **User to Review**: One-to-Many (A user can write multiple reviews on different trips).
 - **Trip to Review**: One-to-Many (A trip can receive multiple reviews from different users).
 - **Booking to Payment**: One-to-One (Typically, each booking results in a single payment transaction, although this could vary based on business rules).
--**Packing Checklist to User**: One-to-Many (Each user can have multiple packing checklists, one for each trip).
--**Packing Checklist to Trip**: One-to-Many (Each trip can have its own packing checklist).
+- **Packing Checklist to User**: One-to-Many (Each user can have multiple packing checklists, one for each trip).
+- **Packing Checklist to Trip**: One-to-Many (Each trip can have its own packing checklist).
 
 ### **Initial Security Measures:**
 
