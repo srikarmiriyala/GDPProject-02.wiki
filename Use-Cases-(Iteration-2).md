@@ -91,4 +91,4 @@
 
 These use cases cover various functionalities of the TravelBuddy platform, from user registration to trip planning, booking, payment, and data management.
 
-![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/UseCaseDiagram.jpeg)
+![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/Use%20case%20diagram%20Iteration%202.jpeg)
