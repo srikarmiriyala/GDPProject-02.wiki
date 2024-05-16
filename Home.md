@@ -31,3 +31,5 @@ Welcome to the GDPProject-02 wiki!
 [Problem Statement (Draft 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Problem-Statement-(Draft-2))
 
 [Data Management Plan (Iteration 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Data-Management-Plan-(Iteration-2))
+
+[Software requirements specification (SRS)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Software-requirements-specification-(SRS))
