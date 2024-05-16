@@ -3,6 +3,7 @@
 **Project Information:**
 * [Project Charter](https://github.com/srikarmiriyala/GDPProject-02/wiki/Project-Charter-(Iteration-1))
 * [About the Developers](https://github.com/srikarmiriyala/GDPProject-02/wiki/About-the-Developers)
+* [Problem Statement](https://github.com/srikarmiriyala/GDPProject-02/wiki/Problem-Statement)
 
 **Design:**
 * [Use Cases (Iteration 2)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Use-Cases-(Iteration-2))
