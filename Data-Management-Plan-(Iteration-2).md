@@ -103,4 +103,4 @@
 9. **Packing Checklist:**
    -Store user-specific packing checklists, integrate with trip profiles, and enable user interaction for adding, editing, and syncing essential travel items and documents.
 
-![MicrosoftTeams-image (2)](https://github.com/srikarmiriyala/GDPProject-02/assets/143144077/819d9f65-063b-4da0-be28-42b8100d8b09)
+![](https://github.com/srikarmiriyala/GDPProject-02/blob/main/Data%20Management%20Plan%20Iteration%202.png)
