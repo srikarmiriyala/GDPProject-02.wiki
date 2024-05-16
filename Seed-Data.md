@@ -13,7 +13,7 @@ This document provides detailed instructions on how to import the provided JSON 
  
 ## Seed Data File
  
-The seed data for this project is contained in a JSON file named `sample_travel_data.json`. This file includes collections such as users, destinations, trips, bookings, flights, activities, reviews, payments, and packing checklists.
+The seed data for this project is contained in a JSON file named [`sample_travel_data.json`](https://github.com/srikarmiriyala/GDPProject-02/blob/main/sample_travel_data.json). This file includes collections such as users, destinations, trips, bookings, flights, activities, reviews, payments, and packing checklists.
  
 ## Importing Seed Data
  
