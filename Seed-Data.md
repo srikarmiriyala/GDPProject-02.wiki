@@ -1,4 +1,6 @@
 # Seed Data
+
+A set of initial data used to fill a database prior to its use in a live setting is known as "seed data." In software development, this information is essential for several reasons, such as testing, development, and demonstration.
  
 # Instructions for Loading Test Data into MongoDB
  
