@@ -28,10 +28,12 @@ Follow these steps to import the seed data into your MongoDB database:
  
 3. **Create or use an existing MongoDB database**:
    - You can create a new database or use an existing one. For this example, we will create/use a database named `travelDatabase`.
-   - Command to use the database: `use travelDatabase`
+   - Command to use the database: `use Travel-Buddy` 
+   - mongosh "mongodb+srv://cluster-travelbuddy.tzel0z7.mongodb.net/" --apiVersion 1 --username admin , this will be the connection String to our 
+     database. You will be prompted for the password for the Database User, admin.
  
 4. **Import the data using `mongoimport`**:
    - Run the following command to import the JSON file into your MongoDB database. Adjust the file path as necessary.
  
    ```bash
-   mongoimport --db travelDatabase --collection users --file /path/to/sample_travel_data.json --jsonArray
+   mongoimport --db Travel-Buddy--collection users --file /path/to/sample_travel_data.json --jsonArray
