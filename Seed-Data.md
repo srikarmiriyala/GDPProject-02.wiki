@@ -119,7 +119,7 @@ A set of initial data used to fill a database prior to its use in a live setting
 }
 ```
 
-### Activities Collection
+### Sample Activities Collection
  
 | _id     | DestinationID | Name        | Description                      | Type    |
 |---------|---------------|-------------|----------------------------------|---------|
@@ -140,7 +140,7 @@ A set of initial data used to fill a database prior to its use in a live setting
 }
 ```
 
-### Reviews Collection
+### Sample Reviews Collection
  
 | _id    | UserID | TripID | Rating | Comments           | Date       |
 |--------|--------|--------|--------|--------------------|------------|
@@ -159,7 +159,7 @@ A set of initial data used to fill a database prior to its use in a live setting
 }
 ```
 
-### Payments Collection
+### Sample Payments Collection
  
 | _id     | BookingID | FlightID | Amount | PaymentDate | PaymentMethod |
 |---------|-----------|----------|--------|-------------|---------------|
@@ -177,7 +177,7 @@ A set of initial data used to fill a database prior to its use in a live setting
 }
 ```
 
-### Packing Checklists Collection
+### Sample Packing Checklists Collection
  
 | _id       | UserID | TripID | ItemName | Status  |
 |-----------|--------|--------|----------|---------|
