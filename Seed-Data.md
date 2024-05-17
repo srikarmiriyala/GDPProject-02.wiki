@@ -1,6 +1,121 @@
 # Seed Data
 
 A set of initial data used to fill a database prior to its use in a live setting is known as "seed data." In software development, this information is essential for several reasons, such as testing, development, and demonstration.
+
+**Sample Data:**
+
+### 1. Users Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "Name": "String",
+  "Email": "String",
+  "Password": "String",
+  "Phone": "String"
+}
+```
+ 
+### 2. Destinations Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "Name": "String",
+  "Description": "String",
+  "Country": "String"
+}
+```
+ 
+### 3. Trips Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "DestinationID": "String",
+  "StartDate": "Date",
+  "EndDate": "Date",
+  "Field": "String"
+}
+```
+ 
+### 4. Bookings Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "UserID": "String",
+  "TripID": "String",
+  "FlightID": "String",
+  "BookingDate": "Date",
+  "Status": "String"
+}
+```
+ 
+### 5. Flights Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "Airline": "String",
+  "DepartureTime": "String", 
+  "ArrivalTime": "String",   
+  "DepartureAirport": "String",
+  "ArrivalAirport": "String",
+  "Price": "Number"
+}
+```
+ 
+### 6. Activities Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "DestinationID": "String",
+  "Name": "String",
+  "Description": "String",
+  "Type": "String"
+}
+```
+ 
+### 7. Reviews Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "UserID": "String",
+  "TripID": "String",
+  "Rating": "Number",
+  "Comments": "String",
+  "Date": "Date"
+}
+```
+ 
+### 8. Payments Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "BookingID": "String",
+  "FlightID": "String",
+  "Amount": "Number",
+  "PaymentDate": "Date",
+  "PaymentMethod": "String"
+}
+```
+ 
+### 9. Packing Checklists Collection
+**Schema:**
+```json
+{
+  "_id": "String",
+  "UserID": "String",
+  "TripID": "String",
+  "ItemName": "String",
+  "Status": "String"
+}
+```
+
  
 # Instructions for Loading Test Data into MongoDB
  
