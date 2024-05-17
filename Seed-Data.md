@@ -15,6 +15,16 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Phone": "String"
 }
 ```
+
+### Sample Users Collection
+ 
+| _id   | Name          | Email                | Password        | Phone       |
+|-------|---------------|----------------------|-----------------|-------------|
+| user1 | John Doe      | johndoe@example.com  | hashed_password | 1234567810  |
+| user2 | Jane Smith    | janesmith@example.com| hashed_password | 1234567820  |
+| user3 | Alice Johnson | alicejohnson@example.com | hashed_password | 1234567830  |
+| user4 | Bob Brown     | bobbrown@example.com | hashed_password | 1234567840  |
+| user5 | Charlie Davis | charliedavis@example.com | hashed_password | 1234567850  |
  
 ### 2. Destinations Collection
 **Schema:**
@@ -26,6 +36,13 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Country": "String"
 }
 ```
+### Sample Destinations Collection
+ 
+| _id           | Name      | Description                              | Country |
+|---------------|-----------|------------------------------------------|---------|
+| destination1  | Paris     | Beautiful city known for its rich history and culture. | France  |
+| destination2  | Rome      | Beautiful city known for its rich history and culture. | Italy   |
+| destination3  | Barcelona | Beautiful city known for its rich history and culture. | Spain   |
  
 ### 3. Trips Collection
 **Schema:**
@@ -38,6 +55,14 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Field": "String"
 }
 ```
+
+### Sample Trips Collection
+ 
+| _id  | DestinationID | StartDate      | EndDate        | Field    |
+|------|---------------|----------------|----------------|----------|
+| trip1| destination1  | 2024-06-05     | 2024-06-13     | Vacation |
+| trip2| destination2  | 2024-06-01     | 2024-06-12     | Vacation |
+| trip3| destination3  | 2024-06-09     | 2024-06-17     | Vacation |
  
 ### 4. Bookings Collection
 **Schema:**
@@ -51,6 +76,14 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Status": "String"
 }
 ```
+
+### Sample Bookings Collection
+ 
+| _id     | UserID | TripID | FlightID | BookingDate | Status   |
+|---------|--------|--------|----------|-------------|----------|
+| booking1| user1  | trip1  | flight1  | 2024-05-20  | Confirmed|
+| booking2| user2  | trip2  | flight2  | 2024-05-20  | Confirmed|
+| booking3| user3  | trip3  | flight3  | 2024-05-20  | Confirmed|
  
 ### 5. Flights Collection
 **Schema:**
@@ -65,6 +98,14 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Price": "Number"
 }
 ```
+
+### Sample Flights Collection
+ 
+| _id   | Airline    | DepartureTime | ArrivalTime | DepartureAirport | ArrivalAirport | Price |
+|-------|------------|---------------|-------------|------------------|----------------|-------|
+| flight1 | Air France | 10:00         | 14:00       | JFK              | CDG            | 500   |
+| flight2 | Alitalia   | 10:00         | 14:00       | JFK              | CDG            | 500   |
+| flight3 | Iberia     | 10:00         | 14:00       | JFK              | CDG            | 500   |
  
 ### 6. Activities Collection
 **Schema:**
@@ -77,6 +118,14 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Type": "String"
 }
 ```
+
+### Activities Collection
+ 
+| _id     | DestinationID | Name        | Description                      | Type    |
+|---------|---------------|-------------|----------------------------------|---------|
+| activity1 | destination1  | Museum Tour | Guided tour of the main attractions. | Culture |
+| activity2 | destination2  | City Tour   | Guided tour of the main attractions. | Culture |
+| activity3 | destination3  | Beach Day   | Guided tour of the main attractions. | Culture |
  
 ### 7. Reviews Collection
 **Schema:**
@@ -90,6 +139,12 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Date": "Date"
 }
 ```
+
+### Reviews Collection
+ 
+| _id    | UserID | TripID | Rating | Comments           | Date       |
+|--------|--------|--------|--------|--------------------|------------|
+| review1| user1  | trip1  | 2      | It was an amazing trip! | 2024-06-11 |
  
 ### 8. Payments Collection
 **Schema:**
@@ -103,6 +158,12 @@ A set of initial data used to fill a database prior to its use in a live setting
   "PaymentMethod": "String"
 }
 ```
+
+### Payments Collection
+ 
+| _id     | BookingID | FlightID | Amount | PaymentDate | PaymentMethod |
+|---------|-----------|----------|--------|-------------|---------------|
+| payment1| booking1  | flight1  | 500    | 2024-05-21  | Credit Card   |
  
 ### 9. Packing Checklists Collection
 **Schema:**
@@ -115,6 +176,12 @@ A set of initial data used to fill a database prior to its use in a live setting
   "Status": "String"
 }
 ```
+
+### Packing Checklists Collection
+ 
+| _id       | UserID | TripID | ItemName | Status  |
+|-----------|--------|--------|----------|---------|
+| checklist1| user1  | trip1  | Passport | Packed  |
 
  
 # Instructions for Loading Test Data into MongoDB
