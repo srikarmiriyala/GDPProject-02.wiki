@@ -55,7 +55,8 @@
 1. **What is your allocated budget for this project?**
 2. **How do you anticipate scaling needs will change in the future??**
 
-##Specific Answers Given
+## Specific Answers Given
+
 During the client meeting, Prof. Mark Chai, our project client, addressed numerous queries regarding the research project proposal:
 - **What are the objectives for the proposed research project?**
 - **What methodologies are used?**
