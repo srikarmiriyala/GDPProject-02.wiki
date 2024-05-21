@@ -1,4 +1,4 @@
-```markdown
+```
 # Client Meeting 2 Summary
 
 ## Attendees
