@@ -35,3 +35,5 @@ Welcome to the GDPProject-02 wiki!
 [Software requirements specification (SRS)](https://github.com/srikarmiriyala/GDPProject-02/wiki/Software-requirements-specification-(SRS))
 
 [Seed Data](https://github.com/srikarmiriyala/GDPProject-02/wiki/Seed-Data)
+
+[Client Meeting 2](https://github.com/srikarmiriyala/GDPProject-02/wiki/Client-Meeting-2)
