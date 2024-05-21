@@ -1,4 +1,3 @@
-```
 # Client Meeting 2 Summary
 
 ## Attendees
@@ -73,4 +72,3 @@ During the client meeting, Prof. Mark Chai, our project client, addressed numero
 
 ## Next Meeting
 The upcoming client meeting is set for **06/03/2024**.
-```
