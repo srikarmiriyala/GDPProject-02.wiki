@@ -1,6 +1,5 @@
-Iteration Plan: Week 2
 
-Q) What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
+**Q) What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
 
 **Interactive Map Exploration**
 
@@ -27,13 +26,13 @@ Reason: The design and development of a user-friendly interface took longer than
 Reason: The task was not completed due to the complexity of developing an efficient filtering system that could handle large amounts of flight data and return accurate results quickly.
 
 
-Q) Which tasks from the previous iteration plan will you move to this current plan?
+**Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
    ->Interactive Map Exploration
 
    ->Flight Booking and Payment
 
-Q) An assignment of tasks to each group member
+**Q) An assignment of tasks to each group member**
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
@@ -46,6 +45,6 @@ Q) An assignment of tasks to each group member
 
 
 
-Q) A concrete plan for demonstrating that every task has been completed.
+**Q) A concrete plan for demonstrating that every task has been completed.**
 
 
