@@ -35,6 +35,15 @@ Q) Which tasks from the previous iteration plan will you move to this current pl
 
 Q) An assignment of tasks to each group member
    
+| Student | Task | Verification |
+|-----------------|-----------------|-----------------|
+| Sai Srikar Miriyala    | task1    | ver1  |
+| Sowmya Reddy Allugari   | task2 | ver2    |
+| Lakshmi Pravallika Bhupathi   | task3    | ver3   |
+| Nishchala Namburi  | task4   | ver4   |
+| Yaswanth Kanakala | task5    | ver5   |
+| Udaykiranreddy Devarapally | task6  | ver6  |
+
 
 
 Q) A concrete plan for demonstrating that every task has been completed.
