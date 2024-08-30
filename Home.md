@@ -37,3 +37,4 @@ Welcome to the GDPProject-02 wiki!
 [Seed Data](https://github.com/srikarmiriyala/GDPProject-02/wiki/Seed-Data)
 
 [Client Meeting 2](https://github.com/srikarmiriyala/GDPProject-02/wiki/Client-Meeting-2)
+[Iteration Plan: Week 2](https://github.com/srikarmiriyala/GDPProject-02/wiki/Iteration-Plan:-Week-2)
