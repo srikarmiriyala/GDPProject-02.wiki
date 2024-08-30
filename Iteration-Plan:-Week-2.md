@@ -37,12 +37,12 @@ Q) An assignment of tasks to each group member
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
-| Sai Srikar Miriyala    | task1    | ver1  |
-| Sowmya Reddy Allugari   | task2 | ver2    |
-| Lakshmi Pravallika Bhupathi   | task3    | ver3   |
-| Nishchala Namburi  | task4   | ver4   |
-| Yaswanth Kanakala | task5    | ver5   |
-| Udaykiranreddy Devarapally | task6  | ver6  |
+| Sai Srikar Miriyala    | Data Retrieval & Backend Integration    | Demonstrate successful data retrieval from APIs and Unit tests for backend data integration.  |
+| Sowmya Reddy Allugari   | Map Interface Design | Review and approve design mockups and Conduct usability tests for interface design.    |
+| Lakshmi Pravallika Bhupathi   |  Real-time Data Display    | Demonstrate real-time updates on the interactive map and Perform end-to-end testing of data flow from backend to front-end display.   |
+| Nishchala Namburi  | Flight Search & Filtering   | Test flight search functionality with different input criteria.   |
+| Yaswanth Kanakala | Booking Process & User Interface    | Demonstration of complete booking process.   |
+| Udaykiranreddy Devarapally | Payment Gateway Integration  | Test payment process with different payment methods.  |
 
 
 
