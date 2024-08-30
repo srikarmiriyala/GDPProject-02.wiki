@@ -29,9 +29,12 @@ Reason: The task was not completed due to the complexity of developing an effici
 
 Q) Which tasks from the previous iteration plan will you move to this current plan?
 
+   ->Interactive Map Exploration
 
+   ->Flight Booking and Payment
 
 Q) An assignment of tasks to each group member
+   
 
 
 Q) A concrete plan for demonstrating that every task has been completed.
