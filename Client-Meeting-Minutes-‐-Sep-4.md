@@ -31,7 +31,7 @@
 
 During the client meeting, Prof. Mark Chai, our project client, addressed numerous queries regarding the research project proposal:
 - **What are the responsibilities of each team member?**
-- **What is the progress for the project? **
+- **What is the progress for the project?**
 - **What will the process look like for ensuring "Real-time Data Display" on the map works seamlessly with the backend?**
 - **Do you have any previous experience on these specific task?**
 - **What features in the booking and payment process are most important for you in terms of user experience and security?**
