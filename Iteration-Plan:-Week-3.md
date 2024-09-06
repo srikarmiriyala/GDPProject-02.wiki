@@ -1,16 +1,16 @@
 **Q) What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
 
-**Interactive Map Exploration**
+**Trip Packing Checklist**
 
-Reason: This task was not completed due to the complexity involved in integrating real-time data retrieval with the interactive map.
+Reason: The development of the Trip Packing Checklist feature was not completed due to unexpected technical challenges in implementing the real-time synchronization and notification system.
 
 **Flight Booking and Payment**
 
-Reason: This task was delayed because of challenges in securing payment processing integration and ensuring that the flight booking system worked seamlessly with third-party APIs.
+Reason: This task was delayed due to difficulties in integrating secure payment processing and ensuring seamless functionality with third-party APIs for the flight booking system.
 
 **Calendar View and Itinerary Management**
 
-Reason: The task was not completed due to difficulties in synchronizing itinerary data across different views and ensuring that notifications were triggered accurately.
+Reason: The task was not completed because of challenges in synchronizing itinerary data across various views and ensuring that notifications were triggered accurately.
 
 **Secure Data Storage and Retrieval**
 
@@ -22,12 +22,12 @@ Reason: The design and development of a user-friendly interface took longer than
 
 **Flight Options Filtering**
 
-Reason: The task was not completed due to the complexity of developing an efficient filtering system that could handle large amounts of flight data and return accurate results quickly.
+Reason: The task was not completed due to the complexity of developing a filtering system capable of efficiently handling large volumes of flight data and providing accurate results quickly.
 
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
-   ->Interactive Map Exploration
+   ->Trip Packing Checklist
 
    ->Flight Booking and Payment
    
@@ -44,7 +44,7 @@ Reason: The task was not completed due to the complexity of developing an effici
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
 | Sai Srikar Miriyala    | Data Retrieval & Backend Integration    | Demonstration of secure storage and retrieval for user profiles, preferences, and booking details. Verification through security tests and database query validation.  |
-| Sowmya Reddy Allugari   | Interactive Map Exploration |   Present real-time map rendering with interactive features, showcasing how user input generates destination recommendations. Validate functionality by displaying relevant recommendations based on input. Conduct unit tests to ensure accurate data retrieval and correct map presentation.  |
+| Sowmya Reddy Allugari   | Trip Packing Checklist |   Show the process of creating, saving, and interacting with the trip packing checklist. Verify functionality by testing the creation, modification, and item check-off features, ensuring that updates are saved and reflected correctly.  |
 | Lakshmi Pravallika Bhupathi   |  Calendar View and Itinerary Management   | Demonstration of the itinerary being added to a calendar view, including notifications for itinerary updates. Unit tests for calendar population and notification triggers.   |
 | Nishchala Namburi  | Flight Options Filtering   | Showcase the ability to search and filter flights based on criteria like airline, price, and departure time. Validate functionality by testing the filters with various parameters to ensure accurate results.  |
 | Yaswanth Kanakala | Flight Booking and Payment    | Show a complete flight search, booking, and payment process, confirming successful transactions. Verify integration with a mock payment gateway. Perform unit tests to validate the booking logic and payment processing functionality.   |
@@ -54,7 +54,7 @@ Reason: The task was not completed due to the complexity of developing an effici
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
-Interactive Map Exploration: Demonstrate real-time map updates with user inputs (destinations, preferences). Present the map design, gather user feedback, and verify data retrieval functionality. Ensure the interactive features (zoom, pan, selection) work smoothly. Final review and sign-off after code checks.
+Trip Packing Checklist: Demonstrate the checklist feature where users create, save, and check off items. Verify that updates to the checklist are saved and notifications for completed items are triggered. Final review to ensure smooth functionality across user sessions.
 
 Flight Booking and Payment: Show the flight search and filter functionality with user inputs (destination, date). Walk through the booking process, complete a mock payment, and verify receipt generation. Test payment logic and user confirmation. Final review to confirm smooth booking flow.
 
