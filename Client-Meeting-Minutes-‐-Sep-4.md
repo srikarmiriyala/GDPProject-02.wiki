@@ -3,28 +3,12 @@
 ## Attendees
 - Sai Srikar Miriyala (S567160)
 - Sowmya Reddy Allugari (S565488)
-- Lakshmi Pravallika Bhupathi (S564196)
-- Nishchala Namburi (S564199)
 - Yaswanth Kanakala (S567546)
 - Udaykiranreddy Devarapally (S567161)
 
 ## Meeting Agenda
 - **Brief introductions** from each group member.
-- **Discuss the key elements required for the proposal:**
-  - Rationale
-  - Objectives
-  - Methodology
-  - Expected outcomes
-  - Timeline
-  - Budget
-  - Ethical considerations
-- **Brief overview** of blockchain technology.
-- **Discussion on current challenges** related to scalability and efficiency.
-- **Allocation of research topics among group members:** Literature review, Scalability solutions
-- **Methodology Outline**
-- **Timeline and Deadlines**
-- **Budget Considerations**
-- **Ethical Considerations**
+- Discussion of Iteration Plan Week 2
 - **Questions and Open Discussion**
 - **Closure** - Summary of the meeting.
 
@@ -32,44 +16,32 @@
 
 ### Questions Asked by Sai Srikar Miriyala
 
-1. **What is the difference between the previous papers and this research proposal?**
-2. **What is the main goal of this research proposal?**
+1. **Are there any areas where collaboration could be improved for the next iteration? **
 
 ### Questions Asked by Sowmya Reddy Allugari
-1. **What software tools are being used?**
-2. **What are the ethical considerations for this research paper?**
-
-### Questions Asked by Lakshmi Pravallika Bhupathi
-1. **Are there potential future projects or expansions you are considering?**
-2. **What kind of data and resources will you provide for this project?**
-
-### Questions Asked by Nishchala Namburi
-1. **Are there any existing datasets or tools that we should use or integrate with?**
-2. **How can the proposed research fix problems or shortcomings in how blockchains are currently used or set up??**
+1. **What should we come up with the next iteration? **
 
 ### Questions Asked by Yaswanth Kanakala
-1. **What risks do you perceive with implementing this blockchain solution?**
-2. **Are there specific technologies or frameworks you're currently using or considering?**
+1. ** Is our process for reviewing and completing iterations effective, or should we make adjustments to how we plan and track progress? **
 
 ### Questions Asked by Udaykiranreddy Devarapally
-1. **What is your allocated budget for this project?**
-2. **How do you anticipate scaling needs will change in the future??**
+1. **Should we adjust our workflows or adopt new tools to increase productivity? **
 
 ## Specific Answers Given
 
 During the client meeting, Prof. Mark Chai, our project client, addressed numerous queries regarding the research project proposal:
-- **What are the objectives for the proposed research project?**
-- **What methodologies are used?**
-- **How many research papers have been reviewed for the literature review?**
-- **What is your timeline?**
-- **What is the budget for the research proposal?**
-- **What are the ethical considerations of the research proposal?**
+- **What are the responsibilities of each team member?**
+- **What is the progress for the project? **
+- **What will the process look like for ensuring "Real-time Data Display" on the map works seamlessly with the backend?**
+- **Do you have any previous experience on these specific task?**
+- **What features in the booking and payment process are most important for you in terms of user experience and security?**
+- **How would you explain the integration of flight search filtering to optimize user experience?**
 
 ## Action Items for Next Meeting
 - **Project Update**- Provide a comprehensive update on the progress made since the last meeting.
-- **Revised Project Timeline and Budget**
-- **Risk Assessment and Mitigation Strategies**
-- **Highlight milestones achieved and any preliminary results or findings.**
+- **Present a basic, functional home page that showcases key features? **
+- **Highlighting completed tasks, ongoing work, and any challenges encountered and make sure all the functional requirements are mapped.**
+
 
 ## Next Meeting
-The upcoming client meeting is set for ****.
+The upcoming client meeting is set for 09/11/2024 .
