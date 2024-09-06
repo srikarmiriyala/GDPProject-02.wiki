@@ -38,8 +38,8 @@ During the client meeting, Prof. Mark Chai, our project client, addressed numero
 - **How would you explain the integration of flight search filtering to optimize user experience?**
 
 ## Action Items for Next Meeting
-- **Project Update**- Provide a comprehensive update on the progress made since the last meeting.
--** Present a basic, functional home page that showcases key features? **
+- **Project Update**: Provide a comprehensive update on the progress made since the last meeting.
+- ** Present a basic, functional home page that showcases key features? **
 - **Highlighting completed tasks, ongoing work, and any challenges encountered and make sure all the functional requirements are mapped.**
 
 
