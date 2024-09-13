@@ -12,16 +12,3 @@
 - Summary of the meeting at the end.
  
 
-Specific questions asked (and who asked them)
-
-***
-Questions Asked by Sai Srikar Miriyala
-How should the next iteration be developed?
-***
-Questions Asked by Sowmya Reddy Allugari
-
-
-Specific answers given (and who gave them)
-Action items: what have you decided you will show the client in your next meeting
-When is the next meeting (no more than two weeks away)
-***
