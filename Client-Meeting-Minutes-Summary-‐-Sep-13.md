@@ -1,4 +1,4 @@
- **Who was present**
+**Who was present**
 Sai Srikar Miriyala (S567160)
 Sowmya Reddy Allugari (S565488)
 Yaswanth Kanakala (S567546)
