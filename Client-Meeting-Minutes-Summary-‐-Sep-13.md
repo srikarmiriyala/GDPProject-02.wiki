@@ -35,8 +35,6 @@
 During the client meeting, Prof. Mark Chai, our project client, addressed numerous queries regarding the research project proposal:
 - **What tasks does each team member have to complete?**
 - **What is the progress for the project?**
-- **What steps will be taken to guarantee that the "Real-time Data Display" on the map and the backend interface together properly?**
-- **Do you have any prior experience with these particular tasks?**
 - **When it comes to security and customer experience, which aspects of the reservation and payment process are most crucial to you?**
 - **In order to maximize user experience, how would you describe the integration of flight search filtering?**
 
