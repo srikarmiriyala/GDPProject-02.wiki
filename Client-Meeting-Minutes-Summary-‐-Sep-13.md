@@ -1,4 +1,4 @@
-# Client Meeting Minutes Summary - Sep 4
+# Client Meeting Minutes Summary - Sep 13
 
 ## Attendees
 - Sai Srikar Miriyala (S567160)
