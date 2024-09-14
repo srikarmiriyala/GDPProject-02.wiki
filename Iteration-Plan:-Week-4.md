@@ -55,8 +55,13 @@ Reason: The task was not completed due to the complexity of developing a filteri
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
 -->Show cluster setup and API in Postman with successful responses and error handling.
+
 -->Present database schemas and demonstrate CRUD operations to verify data integrity.
+
 -->Test registration, login, and profile editing routes using Postman; explain error handling and responses.
+
 -->Demonstrate search functionality and filters for flight routes; verify results with various queries.
+
 -->Perform a full demo of the flight booking and payment process, including mock payment gateway integration and unit test results.
+
 -->Show UI responsiveness on different devices and browsers, share UX feedback, and perform accessibility checks.
