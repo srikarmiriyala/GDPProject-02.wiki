@@ -1,5 +1,12 @@
-this is week 3 plan, we have to make changes
 **Q) What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
+
+**Secure Data Storage and Retrieval**
+
+Reason: This task was not completed as the team faced challenges in implementing robust encryption and secure retrieval methods.
+
+**Intuitive User Interface**
+
+Reason: The design and development of a user-friendly interface took longer than anticipated, particularly in ensuring compatibility and responsiveness across various devices.
 
 **Trip Packing Checklist**
 
@@ -12,14 +19,6 @@ Reason: This task was delayed due to difficulties in integrating secure payment 
 **Calendar View and Itinerary Management**
 
 Reason: The task was not completed because of challenges in synchronizing itinerary data across various views and ensuring that notifications were triggered accurately.
-
-**Secure Data Storage and Retrieval**
-
-Reason: This task was not completed as the team faced challenges in implementing robust encryption and secure retrieval methods.
-
-**Intuitive User Interface**
-
-Reason: The design and development of a user-friendly interface took longer than anticipated, particularly in ensuring compatibility and responsiveness across various devices.
 
 **Flight Options Filtering**
 
