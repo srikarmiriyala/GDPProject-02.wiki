@@ -2,15 +2,15 @@
 
 **Trip Packing Checklist**
 
-Reason: The development of the Trip Packing Checklist feature was not completed due to unexpected technical challenges in implementing the real-time synchronization and notification system.
+Reason: The task was delayed due to integration issues with the existing user interface and data storage systems. 
 
 **Flight Booking and Payment**
 
-Reason: This task was delayed due to difficulties in integrating secure payment processing and ensuring seamless functionality with third-party APIs for the flight booking system.
+Reason: We encountered integration challenges with third-party APIs and had to address issues related to data consistency and system compatibility, which required additional development and testing time.
 
 **Calendar View and Itinerary Management**
 
-Reason: The task was not completed because of challenges in synchronizing itinerary data across various views and ensuring that notifications were triggered accurately.
+Reason: We encountered issues integrating with the existing calendar system and needed additional time to locate and utilize new resources and tools that could better support these requirements.
 
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
