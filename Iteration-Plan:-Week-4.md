@@ -43,25 +43,20 @@ Reason: The task was not completed due to the complexity of developing a filteri
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
-| Sai Srikar Miriyala    | Data Retrieval & Backend Integration    | Demonstration of secure storage and retrieval for user profiles, preferences, and booking details. Verification through security tests and database query validation.  |
-| Sowmya Reddy Allugari   | Trip Packing Checklist |   Show the process of creating, saving, and interacting with the trip packing checklist. Verify functionality by testing the creation, modification, and item check-off features, ensuring that updates are saved and reflected correctly.  |
-| Lakshmi Pravallika Bhupathi   |  Calendar View and Itinerary Management   | Demonstration of the itinerary being added to a calendar view, including notifications for itinerary updates. Unit tests for calendar population and notification triggers.   |
-| Nishchala Namburi  | Flight Options Filtering   | Showcase the ability to search and filter flights based on criteria like airline, price, and departure time. Validate functionality by testing the filters with various parameters to ensure accurate results.  |
-| Yaswanth Kanakala | Flight Booking and Payment    | Show a complete flight search, booking, and payment process, confirming successful transactions. Verify integration with a mock payment gateway. Perform unit tests to validate the booking logic and payment processing functionality.   |
-| Udaykiranreddy Devarapally | Intuitive User Interface  | Demonstration of a fully responsive and user-friendly interface across different devices. Verification through UX testing and feedback from end-users.  |
+| Sai Srikar Miriyala    | Cluster Creation and forked self API to Postman    | Ensure the cluster creation is functioning correctly by running integration tests. Validate API endpoints in Postman by checking response statuses and data consistency.  |
+| Sowmya Reddy Allugari   | a database models for user data and flight data |   Verify database schemas by running SQL queries and checking if the data is correctly stored and retrieved. Perform CRUD operations to ensure data integrity and model relationships.  |
+| Lakshmi Pravallika Bhupathi   |  Post and get routes for register, login and edit profiles for users  | Test API endpoints for user registration, login, and profile editing using Postman or similar tools. Validate data handling and error responses through functional and integration tests.   |
+| Nishchala Namburi  |  Routes for searching one way, two way and airlines  | Validate search routes by simulating various search queries and ensuring correct flight results. Perform tests for edge cases and filter combinations to confirm accurate search functionality. |
+| Yaswanth Kanakala | UI for flight search and booking page  | Verify UI components and booking flow by performing end-to-end tests. Check for proper integration with backend services and ensure the booking process functions as expected.   |
+| Udaykiranreddy Devarapally | UI for login, register and edit profile pages for users  | Perform cross-browser testing to ensure consistent UI presentation. Validate usability and responsiveness through manual testing and feedback collection from users on different devices.  |
 
 
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
-Trip Packing Checklist: Demonstrate the checklist feature where users create, save, and check off items. Verify that updates to the checklist are saved and notifications for completed items are triggered. Final review to ensure smooth functionality across user sessions.
-
-Flight Booking and Payment: Show the flight search and filter functionality with user inputs (destination, date). Walk through the booking process, complete a mock payment, and verify receipt generation. Test payment logic and user confirmation. Final review to confirm smooth booking flow.
-
-Calendar View and Itinerary Management: Present itinerary synchronization with a calendar view. Demonstrate notifications for upcoming events. Verify calendar updates when itinerary changes. Ensure notifications work as expected. Final review and testing across devices.
-
-Secure Data Storage and Retrieval: Demonstrate secure storage and retrieval of user profiles, preferences, and bookings. Perform security testing (encryption, SQL injection). Confirm data integrity and security compliance. Final review of storage logic and security.
-
-Intuitive User Interface: Present the UI design across devices (desktop, mobile) and collect user feedback for improvements. Conduct usability and accessibility tests. Ensure the interface is responsive and easy to navigate. Final review and testing for UI consistency.
-
-Flight Options Filtering: Demonstrate search filters (airline, price, time) and ensure they work correctly. Test multiple filter combinations to verify expected results. Ensure quick, responsive updates. Final code review to check filtering logic and performance.
+-->Show cluster setup and API in Postman with successful responses and error handling.
+-->Present database schemas and demonstrate CRUD operations to verify data integrity.
+-->Test registration, login, and profile editing routes using Postman; explain error handling and responses.
+-->Demonstrate search functionality and filters for flight routes; verify results with various queries.
+-->Perform a full demo of the flight booking and payment process, including mock payment gateway integration and unit test results.
+-->Show UI responsiveness on different devices and browsers, share UX feedback, and perform accessibility checks.
