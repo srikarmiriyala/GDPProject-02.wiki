@@ -30,7 +30,7 @@ Reason: We encountered issues integrating with the existing calendar system and 
 | Lakshmi Pravallika Bhupathi   |  Post and get routes for register, login and edit profiles for users  | Test API endpoints for user registration, login, and profile editing using Postman or similar tools. Validate data handling and error responses through functional and integration tests.   |
 | Nishchala Namburi  |  Routes for searching one way, two way and airlines  | Validate search routes by simulating various search queries and ensuring correct flight results. Perform tests for edge cases and filter combinations to confirm accurate search functionality. |
 | Yaswanth Kanakala | UI for flight search and booking page  | Verify UI components and booking flow by performing end-to-end tests. Check for proper integration with backend services and ensure the booking process functions as expected.   |
-| Udaykiranreddy Devarapally | UI for login, register and edit profile pages for users  | Perform cross-browser testing to ensure consistent UI presentation. Validate usability and responsiveness through manual testing and feedback collection from users on different devices.  |
+| Udaykiranreddy Devarapally | UI for landing page with search details of one way, return multi city flights  | Perform cross-browser testing to ensure consistent UI presentation. Validate usability and responsiveness through manual testing and feedback collection from users on different devices.  |
 
 
 
