@@ -1,49 +1,43 @@
 **Q) What tasks from the previous iteration plan did not get completed?  Why did they not get completed?**
 
-**Trip Packing Checklist**
+**Dynamic Interactions of Home Page**
 
-Reason: The task was delayed due to integration issues with the existing user interface and data storage systems. 
+Reason: Exploring more templates and frameworks for a better future idea. 
 
-**Flight Booking and Payment**
 
-Reason: We encountered integration challenges with third-party APIs and had to address issues related to data consistency and system compatibility, which required additional development and testing time.
-
-**Calendar View and Itinerary Management**
-
-Reason: We encountered issues integrating with the existing calendar system and needed additional time to locate and utilize new resources and tools that could better support these requirements.
 
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
-   ->Routes for searching one way, two way and airlines
+   ->Enhancing the UI of selected flight booking page
 
-   ->Flight Booking and Payment
+   ->UI for landing page with search details of one way, return multi city flights
    
-   ->Cluster creation and forked API to postman
+   ->Adding Airports data through the schema return in the models in the ticket booking agent page
    
 **Q) An assignment of tasks to each group member**
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
-| Sai Srikar Miriyala    | Cluster Creation and forked self API to Postman    | Ensure the cluster creation is functioning correctly by running integration tests. Validate API endpoints in Postman by checking response statuses and data consistency.  |
-| Sowmya Reddy Allugari   | Database models for user data and flight data |   Verify database schemas by running SQL queries and checking if the data is correctly stored and retrieved. Perform CRUD operations to ensure data integrity and model relationships.  |
-| Lakshmi Pravallika Bhupathi   |  Post and get routes for register, login and edit profiles for users  | Test API endpoints for user registration, login, and profile editing using Postman or similar tools. Validate data handling and error responses through functional and integration tests.   |
-| Nishchala Namburi  |  Routes for searching one way, two way and airlines  | Validate search routes by simulating various search queries and ensuring correct flight results. Perform tests for edge cases and filter combinations to confirm accurate search functionality. |
-| Yaswanth Kanakala | UI for flight search and booking page  | Verify UI components and booking flow by performing end-to-end tests. Check for proper integration with backend services and ensure the booking process functions as expected.   |
-| Udaykiranreddy Devarapally | UI for landing page with search details of one way, return multi city flights  | Perform cross-browser testing to ensure consistent UI presentation. Validate usability and responsiveness through manual testing and feedback collection from users on different devices.  |
+| Sai Srikar Miriyala    | Adding Airports data through the schema return in the models in the ticket booking agent page  | Verify that the airport data is correctly displayed on the booking agent page by checking UI elements and ensuring they match the database entries. Conduct unit tests on the schema functions to confirm data retrieval accuracy.  |
+| Sowmya Reddy Allugari   | Creating a booking agent profile page |   Test the profile page for proper data input and output by filling in fields and verifying that updates reflect in the database. Check for user feedback messages upon successful or failed operations.  |
+| Lakshmi Pravallika Bhupathi   |  Enhancement of my booking page  | Review user flows on the booking page by performing usability testing with sample users to gather feedback. Ensure that all enhancements are functional and do not disrupt existing booking processes.  |
+| Nishchala Namburi  |  Optimizing the controller code for one way, return, multicity flight search   | Conduct performance testing to compare response times before and after optimization. Review logs for any errors or warnings generated during search queries to ensure reliability. |
+| Yaswanth Kanakala | Enhancing the UI of selected flight booking page  | Perform A/B testing with users to evaluate the effectiveness of UI changes. Ensure that the booking process remains intuitive and accessible across different devices.  |
+| Udaykiranreddy Devarapally | UI for landing page with search details of one way, return multi city flights including some top airlines and travel partner carousel  | Run user acceptance testing (UAT) sessions to gather feedback on the landing page functionality and layout. Confirm that all links and carousels are operational and display relevant content. |
 
 
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
--->Show cluster setup and API in Postman with successful responses and error handling.
+1. **Documentation of Changes:** Provide detailed documentation outlining all modifications and new features implemented.
 
--->Present database schemas and demonstrate CRUD operations to verify data integrity.
+2. **Testing Results:** Present results from unit, functional, and performance tests to confirm task functionality.
 
--->Test registration, login, and profile editing routes using Postman; explain error handling and responses.
+3. **User Feedback:** Summarize user feedback gathered from testing sessions to highlight improvements and issues.
 
--->Demonstrate search functionality and filters for flight routes; verify results with various queries.
+4. **Visual Evidence:** Include before-and-after screenshots to visually demonstrate UI enhancements and data displays.
 
--->Perform a full demo of the flight booking and payment process, including mock payment gateway integration and unit test results.
+5. **Verification Reports:** Create reports confirming the accuracy of data storage and retrieval in the database.
 
--->Show UI responsiveness on different devices and browsers, share UX feedback, and perform accessibility checks.
+6. **Final Review Meeting:** Organize a team meeting to review all documentation, testing results, and feedback for task completion confirmation.
