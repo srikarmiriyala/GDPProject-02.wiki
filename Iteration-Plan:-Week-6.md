@@ -9,35 +9,33 @@ Reason: The task of optimizing the controller code was not completed due to unex
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
-   ->Enhancing the UI of selected flight booking page
+   ->Routes and Controllers for the airports
 
-   ->UI for landing page with search details of one way, return multi city flights
+   ->UI for Account settings page
    
-   ->Adding Airports data through the schema return in the models in the ticket booking agent page
+   ->Air control page for booking agent 
    
 **Q) An assignment of tasks to each group member**
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
-| Sai Srikar Miriyala    | Adding Airports data through the schema return in the models in the ticket booking agent page  | Verify that the airport data is correctly displayed on the booking agent page by checking UI elements and ensuring they match the database entries. Conduct unit tests on the schema functions to confirm data retrieval accuracy.  |
-| Sowmya Reddy Allugari   | Creating a booking agent profile page |   Test the profile page for proper data input and output by filling in fields and verifying that updates reflect in the database. Check for user feedback messages upon successful or failed operations.  |
-| Lakshmi Pravallika Bhupathi   |  Enhancement of my booking page  | Review user flows on the booking page by performing usability testing with sample users to gather feedback. Ensure that all enhancements are functional and do not disrupt existing booking processes.  |
-| Nishchala Namburi  |  Optimizing the controller code for one way, return, multicity flight search   | Conduct performance testing to compare response times before and after optimization. Review logs for any errors or warnings generated during search queries to ensure reliability. |
-| Yaswanth Kanakala | Enhancing the UI of selected flight booking page  | Perform A/B testing with users to evaluate the effectiveness of UI changes. Ensure that the booking process remains intuitive and accessible across different devices.  |
-| Udaykiranreddy Devarapally | UI for landing page with search details of one way, return multi city flights including some top airlines and travel partner carousel  | Run user acceptance testing (UAT) sessions to gather feedback on the landing page functionality and layout. Confirm that all links and carousels are operational and display relevant content. |
+| Sai Srikar Miriyala    | Code for pagination wherever required  | Verify that pagination works seamlessly across all pages where large datasets are displayed, such as the airport or flight search results. Check that pagination does not disrupt data loading and maintains accurate results on each page.  |
+| Sowmya Reddy Allugari   | Route for air control data and controller code for the same in the backend |   Ensure all API routes are functioning correctly by sending mock requests and verifying proper responses. Conduct integration testing to confirm that air control data is fetched, processed, and stored correctly.  |
+| Lakshmi Pravallika Bhupathi   |  Air control page for booking agent  | Perform UI testing on the booking agent page to ensure that the air control page renders correctly and displays accurate data. Ensure that the page interacts correctly with backend services, and any data manipulation is correctly reflected on the front end. |
+| Nishchala Namburi  |  Routes and Controllers for the airports fetched from the API   | Test API endpoints to verify that airport data is being fetched and displayed accurately on the frontend. Perform stress testing to ensure the routes handle large volumes of data efficiently and without downtime. |
+| Yaswanth Kanakala | Booking agent navbar and displaying demo data for instance  | Verify that the navbar is responsive and intuitive across different devices (desktop, tablet, and mobile). Check that demo data is displayed correctly and updates dynamically based on user interactions.  |
+| Udaykiranreddy Devarapally | UI for Account settings page  | Ensure that all UI components, such as input fields, buttons, and dropdowns, are functional and styled according to design guidelines. Test data inputs and verify that changes are saved and displayed accurately upon page refresh.  |
 
 
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
-1. **Documentation of Changes:** Provide detailed documentation outlining all modifications and new features implemented.
+1.API Testing and Data Verification: For tasks involving backend routes and controllers, API testing tools like Postman will be used to demonstrate that data is fetched, processed, and displayed correctly.
 
-2. **Testing Results:** Present results from unit, functional, and performance tests to confirm task functionality.
+2.Cross-Device and Cross-Browser Testing: Demonstrate that UI elements (e.g., navbar, account settings page) work consistently across different devices and browsers. 
 
-3. **User Feedback:** Summarize user feedback gathered from testing sessions to highlight improvements and issues.
+3.Performance Testing and Load Handling: For tasks involving heavy data handling (e.g., airport routes and pagination), performance testing results will be presented to confirm that the system performs efficiently under load.
 
-4. **Visual Evidence:** Include before-and-after screenshots to visually demonstrate UI enhancements and data displays.
+4.Usability Testing Results: Feedback from user testing sessions will be presented for tasks that involve user interaction (e.g., booking agent page, account settings). 
 
-5. **Verification Reports:** Create reports confirming the accuracy of data storage and retrieval in the database.
-
-6. **Final Review Meeting:** Organize a team meeting to review all documentation, testing results, and feedback for task completion confirmation.
+5.Code Reviews and Peer Validation: All code changes will be submitted for peer review on GitHub using Pull Requests. The reviews will focus on ensuring adherence to best practices (e.g., SOLID principles) and confirming that each feature is functioning as expected.
