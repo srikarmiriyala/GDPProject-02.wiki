@@ -25,6 +25,7 @@ If user does not have an account
 * Enter Password
 * Click on "Register" button and login again.
 ### 2. **Login Successful**
+![image](https://github.com/user-attachments/assets/5431bcc4-f488-4182-8f34-f584fbafe0f8)
 * After successful login we'll get back to the home page
 
 ***
