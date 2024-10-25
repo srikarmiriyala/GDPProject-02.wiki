@@ -24,3 +24,9 @@ If user does not have an account
 * Enter Email ID
 * Enter Password
 * Click on "Register" button and login again.
+### 2. **Login Successful**
+* After successful login we'll get back to the home page.
+
+***
+
+# Case 4: 
