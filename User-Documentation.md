@@ -1,6 +1,6 @@
 ## > Case 1: Home Page
 ![image](https://github.com/user-attachments/assets/3897a285-f759-482f-93d0-79eaa48e39ec)
-1. **Login Button**:
+### 1. **Login Button**:
 * Click on the "login button" for registration and login.
 
 ***
