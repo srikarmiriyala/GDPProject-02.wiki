@@ -2,8 +2,7 @@
 
 **Implementing crud operations in airports**
 
-Reason: 
-
+Reason: The task of implementing CRUD operations in airports was not completed due to time constraints. Unexpected bugs arose in the initial stages of coding, causing delays in the integration of core functionalities.
 
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
