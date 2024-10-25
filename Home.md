@@ -59,3 +59,5 @@ Welcome to the GDPProject-02 wiki!
 [Travel Buddy - Test Plan](https://github.com/srikarmiriyala/GDPProject-02/wiki/Test-Plan-for-Travel-Buddy-Application)
 
 [Iteration Plan: Week 10](https://github.com/srikarmiriyala/GDPProject-02/wiki/Iteration-Plan:-Week-10)
+
+[User Documentation](https://github.com/srikarmiriyala/GDPProject-02/wiki/User-Documentation)
