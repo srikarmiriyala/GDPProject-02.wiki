@@ -7,23 +7,31 @@ Reason: The task of implementing CRUD operations in airports was not completed d
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
-   ->
+   -> Enhancing the interactive map
 
-   ->
+   -> Developing a checklist UI
     
    
 **Q) An assignment of tasks to each group member**
    
 | Student | Task | Verification |
 |-----------------|-----------------|-----------------|
-| Sai Srikar Miriyala   | Implementing planes and routes crud features | Verify that all CRUD operations for planes and routes are functioning correctly, with data being properly stored, retrieved, updated, and deleted from the database. Ensure routes link accurately to corresponding planes.|
-| Sowmya Reddy Allugari   | Updating admin controller, removing the dummy data and integrating the API code in admin controller |   Check that the admin controller successfully integrates with the API, and all dummy data is replaced with live data. Ensure admin-level actions (like editing or deleting data) function correctly. |
-| Lakshmi Pravallika Bhupathi   |  Implementing API for search lists and confirm booking page  | Test the API integration for search results and booking confirmation, ensuring that correct flight options and booking details are displayed in real time and match the database. |
-| Nishchala Namburi  |  Adding validations in Airlines and implementing crud operations in airports  | Validate the added data validation rules for Airlines, ensuring that all inputs meet the set constraints. Confirm that the CRUD operations for airports work smoothly with correct data persisting in the database. |
-| Yaswanth Kanakala | Customizing booking feature implementation in admin page  | Test the customization of the booking feature, ensuring the admin can create, update, and delete bookings without errors. Verify that changes made by the admin are reflected immediately on the frontend. |
-| Udaykiranreddy Devarapally | Updating UI in according to the MongoDB  | Ensure the UI updates are correctly synchronized with MongoDB, confirming that any data changes are accurately reflected in the UI and saved persistently. Test all UI elements to verify that data is fetched and displayed correctly. |
+| Sai Srikar Miriyala   | Implement a basic interactive map feature allowing users to search for specific locations. | Verify that the map displays accurate search results and users can search for locations without performance issues. Test that the map interacts correctly with other UI elements.|
+| Sowmya Reddy Allugari   | Enhancing the interactive map with markers for key locations. |  Check that markers appear at correct locations on the map, are clickable, and display accurate information when selected. Test for responsiveness across devices. |
+| Lakshmi Pravallika Bhupathi   |  Creating a packing checklist feature, providing users with essential items and document reminders.  | Verify that users can add, edit, and delete items in the checklist. Ensure that each item can be marked and changes persist after refreshing the page. |
+| Nishchala Namburi  |  Developing a checklist UI that displays categorized items (e.g., clothing, documents) for user selection and customization. | Check that items are displayed in relevant categories, and users can customize the list by adding/removing categories and items. Ensure that changes save correctly. |
+| Yaswanth Kanakala | Integrate a third-party payment gateway to handle transactions securely for flight bookings.  | Verify that transactions are processed without errors, and test secure data handling during payments. Confirm that successful payments update booking status and appear in transaction history. |
+| Udaykiranreddy Devarapally | Design a simple payment confirmation page that displays payment status and essential booking details.  | Check that payment status displays accurately upon completion and that booking details are clear. Test for correct functionality on page refresh or navigation away and back. |
 
 
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
+1. Interactive Map Search: Show a functional map with searchable locations and verify real-time display accuracy.
 
+2. Map Markers: Demonstrate clickable markers for key locations, confirming they show correct info on all devices.
+
+3. Packing Checklist: Add, edit, and mark checklist items as "packed," ensuring data saves on page refresh.
+
+4. Checklist UI: Display categorized items and confirm user customizations save correctly.
+
+5. Payment & Confirmation: Complete a test transaction, verify booking status updates, and display accurate payment details on confirmation.
