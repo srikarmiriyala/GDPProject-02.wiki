@@ -2,16 +2,15 @@
 
 **Implementing crud operations in airports**
 
-Reason: The task of "Enhancing Flight Controllers" was not completed because integration testing revealed unforeseen bugs that affected the functionality of the flight booking system. Addressing these bugs became a priority, requiring more time than initially estimated. 
-
+Reason: 
 
 
 
 **Q) Which tasks from the previous iteration plan will you move to this current plan?**
 
-   ->Updating admin controller
+   ->
 
-   ->Customizing booking feature
+   ->
     
    
 **Q) An assignment of tasks to each group member**
@@ -29,9 +28,3 @@ Reason: The task of "Enhancing Flight Controllers" was not completed because int
 
 **Q) A concrete plan for demonstrating that every task has been completed.**
 
-1. Planes and Routes CRUD: Code review, unit tests, and integration testing to verify correct CRUD operations and route linking.
-2. Admin Controller API Integration: Peer review and unit tests to ensure API integration and functionality of admin-level actions.
-3. Search Lists and Booking API: Unit and integration tests to validate real-time flight search results and booking confirmation.
-4. Airlines Validations and Airport CRUD: Test validations for Airlines and CRUD operations for Airports with data accuracy checks.
-5. Booking Feature Customization: Verify admin booking actions (create, update, delete) through testing and real-time UI updates.
-6. UI Updates with MongoDB: Test UI synchronization with MongoDB to ensure correct data display and persistent storage.
