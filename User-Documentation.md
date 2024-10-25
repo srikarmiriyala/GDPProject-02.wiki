@@ -84,7 +84,6 @@ To receive any information or updates
 * Fill in the "Contact Number" 
 * Dropdown button in the Contact Number field for selecting the region
 ### 3.**User Personal Details**
-![image](https://github.com/user-attachments/assets/a394ccfd-a01b-4a01-ba84-1b3a8b42a603)
 * Fill in the "Title" of the user
 * Select the "Date of Birth" from the calendar or enter manually
 * Enter "First Name" and "Last Name"
