@@ -72,12 +72,12 @@ The primary functional requirements are organized by feature categories as follo
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 1.1          | Validate user-provided personal information (name, email, password) during registration | Unit          |  Sowmya Reddy Allugari                      |  Nov 10 2024             |
-| FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |   Nov 15 2024                      |   Nishchala            |
+| FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |     Nishchala            |  Nov 15 2024                      | 
 
 ### Planning and Selection Tools
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
-| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional    |  NOV 20 2024                       | Sai Srikar Miriyala              |
+| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional  | Sai Srikar Miriyala   |  NOV 20 2024                                    |
 | FR 2.2          | Validate error handling and input limits within planning tools | Functional |  Uday Kiran Reddy                       | oct 02 2024              |
 
 
