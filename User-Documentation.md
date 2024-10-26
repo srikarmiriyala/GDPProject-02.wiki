@@ -49,9 +49,10 @@ If user does not have an account
 * Here we can see a calendar where we can select the dates, we want to book a flight
 ### 4. **Seats and Travellers**:
 ![image](https://github.com/user-attachments/assets/afa35384-9453-4963-960d-fc0f14a43a19)
+![image](https://github.com/user-attachments/assets/67ae7de2-1ec9-4eb9-b7f4-66e8480ecf0a)
 * Selection of number of adults
 * Selection of number of children
-* Choice of seat type - Economy, Premium
+* Choice of seat type - Economy, Premium Economy, Business, First Class
 * And select "Search Flights"
 
 ***
@@ -69,7 +70,7 @@ If user does not have an account
 
 ***
 
-# Case 6: Bookings
+# Case 6: Flight Booking
 ![image](https://github.com/user-attachments/assets/dae6e3a3-5957-4e6c-b8c1-164cfbb2eea8)
 ### 1. **Review Bookings**:
 In the first section we can see-
