@@ -65,8 +65,8 @@ The primary functional requirements are organized by feature categories as follo
 - **Integration Testing**: Validating component interactions, especially user data processing and calendar synchronization.
 - **UI Testing**: Testing using Mocha for user interactions, such as planning tool navigation, calendar viewing, and UI responsiveness.
 
-##8. Test Deliverables
-###System Registration and Authentication
+## 8. Test Deliverables
+### System Registration and Authentication
 
 
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
@@ -74,21 +74,21 @@ The primary functional requirements are organized by feature categories as follo
 | FR 1.1          | Validate user-provided personal information (name, email, password) during registration | Unit          |                         |               |
 | FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |                         |               |
 
-###Planning and Selection Tools
+### Planning and Selection Tools
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional    |                         |               |
 | FR 2.2          | Validate error handling and input limits within planning tools | Functional |                         |               |
 
 
-###Calendar View
+### Calendar View
 | **Requirement** | **Test Case Description**                                    | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|----------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 3.1          | Display flight details and schedules in a calendar view to support planning | UI          |                         |               |
 
 
 
-###User Interface (UI)
+### User Interface (UI)
 | **Requirement** | **Test Case Description**                                      | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-----------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 4.1          | Ensure a clean, intuitive user interface for seamless navigation and flight management | UI        |                         |               |
