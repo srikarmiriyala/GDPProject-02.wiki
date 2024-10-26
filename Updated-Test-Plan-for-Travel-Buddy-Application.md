@@ -1,13 +1,24 @@
 # TravelBuddy Test Plan
 
 ## 1. Introduction
-This document outlines the test plan for the TravelBuddy application, developed to enhance user experience for trip planning and management. The purpose of this test plan is to ensure that TravelBuddy meets its specified functional requirements, including user registration, planning and selection tools, calendar views, and user interface (UI) consistency. Given project constraints, this test plan will focus primarily on core functionality, with limited non-functional testing such as performance.
+This document outlines the testing strategy for the TravelBuddy application, detailing test cases, data requirements, and scenarios for its key functionalities.
 
-## 2. References
+## 2. Purpose of the Document
+The purpose of this test plan is to verify that the TravelBuddy application meets its functional requirements, ensuring the proper functioning of user registration, planning and selection tools, calendar views, and user interface (UI) consistency.
+
+## 3. Summary of the Goals of the Test Plan
+- Validate user registration and authentication functionalities.
+- Ensure the planning and selection tools work effectively for users to plan and choose destinations.
+- Test the calendar view for displaying trip schedules and activities.
+- Confirm the user interface provides a consistent and responsive experience across devices.
+- Evaluate limited non-functional aspects such as performance.
+
+
+## 4. References
 - **TravelBuddy**: TravelBuddy aims to streamline travel planning by offering users centralized access to trip management tools. Key features include user registration, destination planning, scheduling, and a responsive, user-friendly interface.
 - **Link to Functional Requirements**: [Functional Requirements](https://github.com/srikarmiriyala/GDPProject-02/wiki)
 
-## 3. Features to be Tested
+## 5. Features to be Tested
 | **Feature Description**              | **List of Functional Requirements**      |
 |--------------------------------------|------------------------------------------|
 | User Registration                    | FR 1.1, FR 1.2                           |
@@ -31,7 +42,7 @@ The primary functional requirements are organized by feature categories as follo
 ### 4. User Interface (UI)
 - The system SHALL display a consistent, responsive UI, allowing users to navigate and interact with TravelBuddy features without interface errors.
 
-## 4. Features Not to be Tested
+## 6. Features Not to be Tested
 | **Feature Description**              | **List of Functional Requirements**      | **Rationale**                                                                                      |
 |--------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------------|
 | Real-Time Booking and Payment Integration | Not applicable                     | The initial release does not include real-time booking and payment processing.                     |
@@ -54,7 +65,7 @@ The primary functional requirements are organized by feature categories as follo
   
 - **Built-In Checklist Feature**  
   *Reason*: The checklist feature, while useful, is an auxiliary feature and is lower priority for initial testing.
-## 5. Approach
+## 7. Approach
 
 ### Tools
 - **Mocha/Jest**: For Unit and Integration testing.
