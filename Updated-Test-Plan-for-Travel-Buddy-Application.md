@@ -77,8 +77,8 @@ The primary functional requirements are organized by feature categories as follo
 ### Planning and Selection Tools
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
-| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional  | Sai Srikar Miriyala   |  NOV 20 2024                                    |
-| FR 2.2          | Validate error handling and input limits within planning tools | Functional |  Uday Kiran Reddy                       | oct 02 2024              |
+| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional  | Sai Srikar Miriyala   |  Nov 20 2024                                    |
+| FR 2.2          | Validate error handling and input limits within planning tools | Functional |  Udaykiranreddy Devarapally  | oct 02 2024          |
 
 
 ### Calendar View
