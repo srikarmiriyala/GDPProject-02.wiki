@@ -8,6 +8,13 @@ This document outlines the test plan for the TravelBuddy application, developed 
 - **Link to Functional Requirements**: [Functional Requirements](https://github.com/srikarmiriyala/GDPProject-02/wiki)
 
 ## 3. Features to be Tested
+| **Feature Description**              | **List of Functional Requirements**      |
+|--------------------------------------|------------------------------------------|
+| User Registration                    | FR 1.1, FR 1.2                           |
+| Planning and Selection Tools         | FR 2.1, FR 2.2                           |
+| Calendar View                        | FR 3.1                                   |
+| User Interface (UI)                  | FR 4.1, FR 4.2                           |
+
 The primary functional requirements are organized by feature categories as follows:
 
 ### 1. System Registration and Authentication
@@ -25,6 +32,14 @@ The primary functional requirements are organized by feature categories as follo
 - The system SHALL display a consistent, responsive UI, allowing users to navigate and interact with TravelBuddy features without interface errors.
 
 ## 4. Features Not to be Tested
+| **Feature Description**              | **List of Functional Requirements**      | **Rationale**                                                                                      |
+|--------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Real-Time Booking and Payment Integration | Not applicable                     | The initial release does not include real-time booking and payment processing.                     |
+| Interactive Maps and Detailed Flight Guides | Not applicable                  | Maps and guides are planned for future releases, as they are auxiliary to core functionality.      |
+| Advanced Search and Filter for Flights  | Not applicable                    | Basic search and selection capabilities will be provided, with advanced filtering deferred.        |
+| User Data Storage and Security Validation | Not applicable                  | Non-functional validation on data storage and encryption will be addressed in later iterations.    |
+| Built-In Checklist Feature           | Not applicable                         | The checklist is a supplementary feature and is not a priority for initial testing.                |
+
 - **Real-Time Booking and Payment Integration**  
   *Reason*: Direct integration with airline APIs for real-time booking and payment processing is not in the initial release; focus is on planning and scheduling features.
   
