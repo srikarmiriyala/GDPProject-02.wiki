@@ -1,1 +1,42 @@
+# TravelBuddy Test Plan
+
+## 1. Introduction
+This document outlines the test plan for the TravelBuddy application, developed to enhance user experience for trip planning and management. The purpose of this test plan is to ensure that TravelBuddy meets its specified functional requirements, including user registration, planning and selection tools, calendar views, and user interface (UI) consistency. Given project constraints, this test plan will focus primarily on core functionality, with limited non-functional testing such as performance.
+
+## 2. References
+- **TravelBuddy**: TravelBuddy aims to streamline travel planning by offering users centralized access to trip management tools. Key features include user registration, destination planning, scheduling, and a responsive, user-friendly interface.
+- **Link to Functional Requirements**: [Functional Requirements](https://github.com/srikarmiriyala/GDPProject-02/wiki)
+
+## 3. Features to be Tested
+The primary functional requirements are organized by feature categories as follows:
+
+### 1. System Registration and Authentication
+- The system SHALL validate user-provided personal information during registration, such as name, email, and password.
+- The system SHALL prevent registration with invalid or duplicate data entries.
+
+### 2. Planning and Selection Tools
+- The system SHALL provide accessible tools for users to plan and select destinations effectively.
+- The system SHALL validate user inputs and handle errors gracefully within the selection tools.
+
+### 3. Calendar View
+- The system SHALL present a calendar view displaying relevant scheduling details, such as trip dates and activities.
+
+### 4. User Interface (UI)
+- The system SHALL display a consistent, responsive UI, allowing users to navigate and interact with TravelBuddy features without interface errors.
+
+## 4. Features Not to be Tested
+- **Real-Time Booking and Payment Integration**  
+  *Reason*: Direct integration with airline APIs for real-time booking and payment processing is not in the initial release; focus is on planning and scheduling features.
+  
+- **Interactive Maps and Detailed Flight Guides**  
+  *Reason*: While map and guide features may enhance user experience, they are not critical to core functionality and will be deferred to a later stage.
+  
+- **Advanced Search and Filter Functionality for Flights**  
+  *Reason*: The initial release will provide basic search and selection capabilities, with advanced filtering planned for future updates.
+  
+- **User Data Storage and Security Validation**  
+  *Reason*: Non-functional aspects like encryption and data storage validation will not be covered in detail in this round; functional validation focuses on core features.
+  
+- **Built-In Checklist Feature**  
+  *Reason*: The checklist feature, while useful, is an auxiliary feature and is lower priority for initial testing.
 
