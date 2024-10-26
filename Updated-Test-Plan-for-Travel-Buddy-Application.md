@@ -66,7 +66,6 @@ The primary functional requirements are organized by feature categories as follo
 - **UI Testing**: Testing using Mocha for user interactions, such as planning tool navigation, calendar viewing, and UI responsiveness.
 
 ##8. Test Deliverables
-
 ###System Registration and Authentication
 
 
@@ -76,7 +75,6 @@ The primary functional requirements are organized by feature categories as follo
 | FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |                         |               |
 
 ###Planning and Selection Tools
-
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional    |                         |               |
@@ -84,7 +82,6 @@ The primary functional requirements are organized by feature categories as follo
 
 
 ###Calendar View
-
 | **Requirement** | **Test Case Description**                                    | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|----------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 3.1          | Display flight details and schedules in a calendar view to support planning | UI          |                         |               |
@@ -92,7 +89,6 @@ The primary functional requirements are organized by feature categories as follo
 
 
 ###User Interface (UI)
-
 | **Requirement** | **Test Case Description**                                      | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-----------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 4.1          | Ensure a clean, intuitive user interface for seamless navigation and flight management | UI        |                         |               |
