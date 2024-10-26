@@ -169,19 +169,19 @@ The primary functional requirements are organized by feature categories as follo
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 1.1          | Validate user-provided personal information (name, email, password) during registration | Unit          |  Sowmya Reddy Allugari                      |  Nov 10 2024             |
-| FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |     Nishchala            |  Nov 15 2024                      | 
+| FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |     Nishchala            |  Nov 08 2024                      | 
 
 ### Planning and Selection Tools
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
-| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional  | Sai Srikar Miriyala   |  Nov 20 2024                                    |
-| FR 2.2          | Validate error handling and input limits within planning tools | Functional |  Udaykiranreddy Devarapally  | oct 02 2024          |
+| FR 2.1          | Provide tools for destination planning and selection, including dates and flight options | Functional  | Sai Srikar Miriyala   |  Nov 06 2024                                    |
+| FR 2.2          | Validate error handling and input limits within planning tools | Functional |  Udaykiranreddy Devarapally  | oct 15 2024          |
 
 
 ### Calendar View
 | **Requirement** | **Test Case Description**                                    | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|----------------------------------------------------------------|---------------|-------------------------|---------------|
-| FR 3.1          | Display flight details and schedules in a calendar view to support planning | UI          | Lakshmi Pravalika Bhupathi                        | oct 15 2024            |
+| FR 3.1          | Display flight details and schedules in a calendar view to support planning | UI          | Lakshmi Pravalika Bhupathi                        | oct 20 2024            |
 
 
 
@@ -189,7 +189,7 @@ The primary functional requirements are organized by feature categories as follo
 | **Requirement** | **Test Case Description**                                      | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-----------------------------------------------------------------|---------------|-------------------------|---------------|
 | FR 4.1          | Ensure a clean, intuitive user interface for seamless navigation and flight management | UI        | Yashwanth Kanakala                        |  oct 20 2024             |
-| FR 4.2          | Confirm UI responsiveness and functionality across screens     | UI           | Yashwanth Kanakala                       | oct 20 2024              |
+| FR 4.2          | Confirm UI responsiveness and functionality across screens     | UI           | Yashwanth Kanakala                       | oct 23 2024              |
 
 
 
