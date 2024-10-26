@@ -71,7 +71,7 @@ The primary functional requirements are organized by feature categories as follo
 
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
-| FR 1.1          | Validate user-provided personal information (name, email, password) during registration | Unit          |                         |               |
+| FR 1.1          | Validate user-provided personal information (name, email, password) during registration | Unit          |  Sowmya Reddy                       |  Nov 10 2024             |
 | FR 1.2          | Prevent registration with invalid or duplicate data entries | Unit          |                         |               |
 
 ### Planning and Selection Tools
