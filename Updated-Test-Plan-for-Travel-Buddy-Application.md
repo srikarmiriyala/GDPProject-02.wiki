@@ -79,6 +79,92 @@ The primary functional requirements are organized by feature categories as follo
 ## 8. Test Deliverables
 ### System Registration and Authentication
 
+#### 1. Initial Version of the Registration Test Case
+**How it will be tested:**
+- Test registration by validating each input field (name, email format, password complexity) against the requirements.
+- Test success with valid inputs and failure with incorrect or incomplete inputs.
+
+**Test Cases:**
+- **General cases:** Register with valid information.
+- **Error cases:** Attempt registration with missing or invalid fields.
+- **Edge cases:** Test with long names, complex passwords, or rare email formats.
+
+**Pass/Fail Criteria:** Registration succeeds only with valid inputs; all fields are validated properly.
+
+#### 2. Test Case for Handling Invalid or Duplicate Data During User Registration
+**How it will be tested:**
+- Test for rejection of invalid data formats, such as existing email, missing password, or unformatted email.
+- Check for duplicate entry rejection.
+
+**Test Cases:**
+- **General cases:** Register with unique information.
+- **Error cases:** Register with duplicate email or blank fields.
+- **Edge cases:** Multiple registrations in a short period with similar data.
+
+**Pass/Fail Criteria:** The system only allows unique and properly formatted data entries.
+
+---
+
+### Planning and Selection Tools
+
+#### 1. Initial Version of the Planning and Selection Tools Test Case
+**How it will be tested:**
+- Verify that planning tools (e.g., destination selectors) are accessible and display options correctly.
+- Test for smooth selection and usability in different scenarios.
+
+**Test Cases:**
+- **General cases:** Select a destination and navigate through available options.
+- **Error cases:** Test with unavailable options.
+- **Edge cases:** Test with maximum options loaded.
+
+**Pass/Fail Criteria:** Users should access and select planning tools without issues.
+
+#### 2. Second Version of the Planning and Selection Tools Test Case, Focusing on Error Handling and Input Validation
+**How it will be tested:**
+- Check error handling when users input invalid data or exceed limits.
+- Validate that the tools properly restrict and guide user input.
+
+**Test Cases:**
+- **General cases:** Complete a destination search with valid criteria.
+- **Error cases:** Input invalid or excessive criteria.
+- **Edge cases:** Enter edge-case values for each input field.
+
+**Pass/Fail Criteria:** Input validation restricts users to valid options; errors are handled gracefully.
+
+---
+
+### Calendar View
+
+#### 1. Initial Version of the Calendar View Test Case
+**How it will be tested:**
+- Test calendar display for flight schedules, verifying that times and details align with user-selected preferences.
+- Test interactivity, such as clicking on a date for more information.
+
+**Test Cases:**
+- **General cases:** View calendar for a selected week or month.
+- **Error cases:** View when no schedules are available.
+- **Edge cases:** Test with a large number of scheduled entries.
+
+**Pass/Fail Criteria:** The calendar should display accurate, timely schedules without interface lag.
+
+---
+
+### User Interface (UI)
+
+#### 1. Initial Version of the User Interface Test Case
+**How it will be tested:**
+- Validate the layout, alignment, and functionality of UI elements.
+- Check responsiveness on different screen sizes and browsers.
+
+**Test Cases:**
+- **General cases:** Interact with UI elements to complete a registration.
+- **Error cases:** Handle cases where UI elements fail to respond.
+- **Edge cases:** Test UI responsiveness on uncommon screen resolutions.
+
+**Pass/Fail Criteria:** UI elements display consistently and respond as expected across devices.
+
+### System Registration and Authentication
+
 
 | **Requirement** | **Test Case Description**                                   | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|-------------------------------------------------------------|---------------|-------------------------|---------------|
