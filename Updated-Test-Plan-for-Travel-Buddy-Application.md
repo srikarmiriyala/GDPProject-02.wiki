@@ -165,7 +165,7 @@ The primary functional requirements are organized by feature categories as follo
 ### Test case for handling invalid or duplicate data during user registration
 | **Requirement** | **Test Case Description** | **Test Type** | **Person Responsible** | **Completed** |
 |-----------------|---------------------------|----------------|-----------------------|---------------|
-| FR 2.1          | Test for registration with unique information | Integration    | Namburi, Nishchala    | 10/15/2025    |
+| FR 2.1          | Test for registration with unique information | Integration    | Namburi, Nishchala    | 10/15/2024    |
 | FR 2.2          | Test for registration with duplicate email or blank fields | Integration    | Namburi, Nishchala    | 10/18/2024    |
 | FR 2.3          | Test for handling multiple registration attempts with similar data in a short time period | Integration    | Namburi, Nishchala    | 10/18/2024    |
 
