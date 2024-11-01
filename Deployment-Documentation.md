@@ -1,6 +1,6 @@
 # Travel Buddy - Flight Booking System Deployment Documentation
 
-**Wiki URL**: [Travel Buddy Deployment Documentation](https://github.com/srikarmiriyala/GDPProject-02/wiki/Travel-Buddy-Deployment-Documentation)  
+**Wiki URL**: [Travel Buddy Deployment Documentation]()  
 **Group Topic**: Travel Buddy - Flight Booking System  
 **Group Number**: 02  
 **Members**: 
