@@ -1,4 +1,3 @@
-# Travel Buddy Deployment Document
 
 **Group Topic**: Travel Buddy - Flight Booking System  
 **Group Number**: 02
