@@ -204,7 +204,7 @@ In the frontend directory, rename `.env.example` to `.env.local`, and set the fo
 Example `.env.local` configuration:
 
 ```plaintext
-NEXT_PUBLIC_API_URL=http://localhost:5000
+NEXT_PUBLIC_API_URL=http://localhost:3000
 ```
 
 ### Backend `.env`
