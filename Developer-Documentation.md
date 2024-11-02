@@ -1,5 +1,4 @@
 # TRAVEL BUDDY - Flight Booking Project Developer Documentation
----
 
 **Wiki URL**: [Travel Buddy Developer Documentation](https://github.com/srikarmiriyala/GDPProject-02/wiki/Developer-Documentation)  
 **Group Topic**: Travel Buddy - Flight Booking System  
@@ -11,7 +10,9 @@ Nishchala Namburi,
 Yashwanth Kanakala, 
 Lakshmi Pravalika Bhupathi,
 Udaykiranreddy Devarapally 
+
 ---
+
 To set up, operate, and test the **TRAVEL BUDDY**, which combines the Amadeus for Developers APIs for flight data, follow the detailed instructions in this documentation. To get the development environment up and running fast, a developer who is not familiar with the project should be able to follow this approach.
 
 ---
