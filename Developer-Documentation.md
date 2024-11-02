@@ -1,6 +1,6 @@
 # TRAVEL BUDDY - Flight Booking Project Developer Documentation
 
-This documentation provides comprehensive instructions for setting up, running, and testing the **TRAVEL BUDDY**, which integrates the Amadeus for Developers APIs for flight data. A developer unfamiliar with the project should be able to follow this guide to quickly get the development environment running.
+To set up, operate, and test the **TRAVEL BUDDY**, which combines the Amadeus for Developers APIs for flight data, follow the detailed instructions in this documentation. To get the development environment up and running fast, a developer who is not familiar with the project should be able to follow this approach.
 
 ---
 
