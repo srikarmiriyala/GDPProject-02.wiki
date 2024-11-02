@@ -173,24 +173,6 @@ For more details, refer to the [Amadeus for Developers documentation](https://de
 
 ## Testing the Code
 
-### Backend Testing
-
-The backend uses **Jest** for testing. To run tests, navigate to the backend directory and execute:
-
-```bash
-npm run test
-```
-
-### Frontend Testing
-
-For frontend tests, Jest and React Testing Library are likely configured. Run the following command in the frontend directory:
-
-```bash
-npm run test
-```
-
----
-
 ### **Backend Testing**
 
 The backend testing focuses on verifying the server logic, API endpoints, database interactions, and core business logic.
