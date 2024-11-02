@@ -173,15 +173,9 @@ For more details, refer to the [Amadeus for Developers documentation](https://de
 
 ## Testing the Code
 
-summaryJest Official Documentationturn0search1
-Jest is a comprehensive JavaScript testing framework that offers a rich set of features for unit, integration, and end-to-end testing. To explore its capabilities, refer to the official documentation linked above.
+We use **Jest** as our main testing framework for both the backend and frontend. Jest provides powerful features for running unit, integration, and UI tests in a simple and structured way.
 
-For specific topics, consider the following sections:
-
-- **Getting Started**: Learn how to set up Jest in your project.
-- **Configuration**: Understand how to customize Jest's behavior.
-- **Mock Functions**: Discover how to create and use mock functions in your tests.
-- **CLI Options**: Explore command-line options for running tests.
+For more information on Jest, refer to the [Jest Official Documentation](https://jestjs.io/).
 
 
 ### **Backend Testing**
