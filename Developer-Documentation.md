@@ -217,26 +217,7 @@ Backend tests can be structured as:
 - **Unit Tests**: These test individual functions or components of the backend, such as authentication functions, database utilities, or helper functions.
 - **Integration Tests**: These verify that different parts of the backend work together, such as an API endpoint interacting with the database.
 
-#### **Example of a Backend Test with Jest**
-For example, a simple test for a user registration function might look like this:
 
-```javascript
-// register.test.js
-const request = require('supertest');
-const app = require('./app'); // Import your Express app
-
-describe('User Registration', () => {
-    test('should register a user with valid information', async () => {
-        const response = await request(app).post('/register').send({
-            name: 'Test User',
-            email: 'testuser@example.com',
-            password: 'password123'
-        });
-        expect(response.statusCode).toBe(201);
-        expect(response.body).toHaveProperty('message', 'User registered successfully');
-    });
-});
-```
 
 #### **Viewing Test Results**
 - **PASS**: Indicates the tests were successful.
@@ -279,30 +260,7 @@ Frontend tests are typically structured as:
 - **Unit Tests**: Test individual components or functions. For instance, a test that checks if a form component renders correctly.
 - **Integration Tests**: Check if components work together, such as a form submission triggering an API call.
 
-#### **Example of a Frontend Test with React Testing Library**
-Below is an example test for a login form component using Jest and React Testing Library:
 
-```javascript
-// LoginForm.test.js
-import { render, screen, fireEvent } from '@testing-library/react';
-import LoginForm from './LoginForm';
-
-test('renders the login form', () => {
-    render(<LoginForm />);
-    expect(screen.getByLabelText(/username/i)).toBeInTheDocument();
-    expect(screen.getByLabelText(/password/i)).toBeInTheDocument();
-});
-
-test('submits the form with valid data', () => {
-    render(<LoginForm />);
-    fireEvent.change(screen.getByLabelText(/username/i), { target: { value: 'testuser' } });
-    fireEvent.change(screen.getByLabelText(/password/i), { target: { value: 'password123' } });
-    fireEvent.click(screen.getByText(/submit/i));
-
-    // Assume the form submits a success message
-    expect(screen.getByText(/login successful/i)).toBeInTheDocument();
-});
-```
 
 #### **Viewing Test Results**
 - **PASS**: Each passed test will show as a green checkmark in the console.
