@@ -191,6 +191,143 @@ npm run test
 
 ---
 
+### **Backend Testing**
+
+The backend testing focuses on verifying the server logic, API endpoints, database interactions, and core business logic.
+
+#### **Tools Used**
+- **Jest**: A testing framework used to run and organize tests, providing functions to mock data and simulate requests.
+
+#### **How to Run Backend Tests**
+1. **Navigate to the backend directory** in your project. This is typically where your `package.json` file is located for the backend.
+
+   ```bash
+   cd path/to/backend
+   ```
+
+2. **Run the Tests**:
+   - Execute the following command to run all backend tests:
+     ```bash
+     npm run test
+     ```
+   - This command uses Jest to locate test files (usually with `.test.js` or `.spec.js` extensions) and executes them.
+
+#### **Structure of Backend Tests**
+Backend tests can be structured as:
+- **Unit Tests**: These test individual functions or components of the backend, such as authentication functions, database utilities, or helper functions.
+- **Integration Tests**: These verify that different parts of the backend work together, such as an API endpoint interacting with the database.
+
+#### **Example of a Backend Test with Jest**
+For example, a simple test for a user registration function might look like this:
+
+```javascript
+// register.test.js
+const request = require('supertest');
+const app = require('./app'); // Import your Express app
+
+describe('User Registration', () => {
+    test('should register a user with valid information', async () => {
+        const response = await request(app).post('/register').send({
+            name: 'Test User',
+            email: 'testuser@example.com',
+            password: 'password123'
+        });
+        expect(response.statusCode).toBe(201);
+        expect(response.body).toHaveProperty('message', 'User registered successfully');
+    });
+});
+```
+
+#### **Viewing Test Results**
+- **PASS**: Indicates the tests were successful.
+- **FAIL**: Shows which tests didn’t meet the expected results, providing error messages and stack traces to help diagnose issues.
+
+#### **Generating Code Coverage**
+You can run Jest with a coverage flag to see how much of your backend code is covered by tests:
+
+```bash
+npm test -- --coverage
+```
+
+Jest will output a coverage summary, showing which parts of the codebase have been tested. It will also create a `coverage` folder containing an HTML report for more detailed analysis.
+
+---
+
+### **Frontend Testing**
+
+Frontend testing ensures that the user interface behaves as expected, testing components, user interactions, and visual elements.
+
+#### **Tools Used**
+- **Jest**: Used in the frontend to test logic within components, such as helper functions or event handlers.
+- **React Testing Library**: A testing library that provides utilities for testing React components by simulating user interactions, such as clicking buttons or filling out forms.
+
+#### **How to Run Frontend Tests**
+1. **Navigate to the frontend directory** of your project:
+   ```bash
+   cd path/to/frontend
+   ```
+
+2. **Run the Tests**:
+   - Execute the following command to run all frontend tests:
+     ```bash
+     npm run test
+     ```
+   - This command triggers Jest to locate and run all `.test.js` or `.spec.js` files in the frontend directory.
+
+#### **Structure of Frontend Tests**
+Frontend tests are typically structured as:
+- **Unit Tests**: Test individual components or functions. For instance, a test that checks if a form component renders correctly.
+- **Integration Tests**: Check if components work together, such as a form submission triggering an API call.
+
+#### **Example of a Frontend Test with React Testing Library**
+Below is an example test for a login form component using Jest and React Testing Library:
+
+```javascript
+// LoginForm.test.js
+import { render, screen, fireEvent } from '@testing-library/react';
+import LoginForm from './LoginForm';
+
+test('renders the login form', () => {
+    render(<LoginForm />);
+    expect(screen.getByLabelText(/username/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/password/i)).toBeInTheDocument();
+});
+
+test('submits the form with valid data', () => {
+    render(<LoginForm />);
+    fireEvent.change(screen.getByLabelText(/username/i), { target: { value: 'testuser' } });
+    fireEvent.change(screen.getByLabelText(/password/i), { target: { value: 'password123' } });
+    fireEvent.click(screen.getByText(/submit/i));
+
+    // Assume the form submits a success message
+    expect(screen.getByText(/login successful/i)).toBeInTheDocument();
+});
+```
+
+#### **Viewing Test Results**
+- **PASS**: Each passed test will show as a green checkmark in the console.
+- **FAIL**: Any failed tests will display the expected vs. actual results.
+
+#### **Generating Code Coverage**
+Similar to the backend, you can generate a coverage report for the frontend:
+
+```bash
+npm test -- --coverage
+```
+
+Jest will provide a coverage summary, and you can access a detailed report in the `coverage` folder.
+
+---
+
+### **Summary**
+- **Backend Tests**: Focus on server logic, API endpoints, and database interactions. Run `npm run test` in the backend directory.
+- **Frontend Tests**: Focus on UI components, user interactions, and state updates. Run `npm run test` in the frontend directory.
+- **Code Coverage**: Use `npm test -- --coverage` to see which parts of the code are tested and to improve test coverage as needed.
+
+This setup ensures that both the backend and frontend are tested thoroughly, improving code reliability and user experience. Let me know if you need more details on any specific testing area!
+
+---
+
 ## Environment Variables
 
 Environment variables are essential for connecting to external services like Amadeus APIs, MongoDB, and JWT authentication. Both frontend and backend require specific configurations.
