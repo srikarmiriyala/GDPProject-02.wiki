@@ -67,3 +67,7 @@ Welcome to the GDPProject-02 wiki!
 [Developer Documentation](https://github.com/srikarmiriyala/GDPProject-02/wiki/Developer-Documentation)
 
 [Deployment Documentation](https://github.com/srikarmiriyala/GDPProject-02/wiki/Deployment-Documentation)
+
+[Burndown Checklist](https://github.com/srikarmiriyala/GDPProject-02/wiki/Burndown-Checklist)
+
+
