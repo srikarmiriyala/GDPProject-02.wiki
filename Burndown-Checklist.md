@@ -16,17 +16,18 @@
 
 
 ### **Completed (Has tests but needs more tests or fixes)**
-- Store and retrieve user data, including preferences, flight reservations, and itineraries, securely.
+- Display flight details and schedules in a calendar view to aid in planning.
 - Ensure a clean and intuitive user interface for seamless navigation and flight management.
 
 ### **Completed (Untestable)**
 - Offer detailed flight guides for exploring destinations and airlines.
 - Offer interactive maps and flight itinerary creation features.
-- Facilitate real-time booking for flights through integration with airline APIs and confirm payment.
+- Offer a built-in checklist feature to help users pack and prepare for their trips, including essential items and documents.
+- Store and retrieve user data, including preferences, flight reservations, and itineraries, securely.
 
 ### **Completed (Untested)**
-- Offer a built-in checklist feature to help users pack and prepare for their trips, including essential items and documents.
+- Facilitate real-time booking for flights through integration with airline APIs and confirm payment.
 
 ### **Uncompleted**
-- Display flight details and schedules in a calendar view to aid in planning.
+- 
 - Offer search and filter functionality for flight options.
