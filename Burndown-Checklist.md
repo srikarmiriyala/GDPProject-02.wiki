@@ -35,5 +35,4 @@
 - Facilitate real-time booking for flights through integration with airline APIs and confirm payment.
 
 ### **Uncompleted**
-- 
 - Offer search and filter functionality for flight options.
