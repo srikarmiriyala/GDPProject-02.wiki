@@ -10,14 +10,20 @@
 | FR 2.1           | Test for registration with unique information         |   Unit testing         | [Test Case2.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase2.1.xlsx)   |
 | FR 2.2           | Test for registration with duplicate email fields             | Unit testing           | [Test Case2.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase2.2.xlsx)    |
 | FR 2.3           | Test for registration with blank fields         | Unit testing           | [Test Case2.3](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase2.3.xlsx)   |
-| FR 3.1           | Verify that the user can select a destination and navigate through available options.         |   Unit testing         | [Test Case3.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase3.1.xlsx)   |
-| FR 3.2           | Verify the system's response when attempting to select an unavailable destination option.            | Unit testing           | [Test Case3.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase3.2.xlsx)    |
-| FR 4.1           | Complete a destination search with valid criteria        | Unit testing           | [Test Case4.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase4.1.xlsx)   |
+| FR 3.1           | Verify that the user can select a destination and navigate through available options.         |   Automated UI testing         | [Test Case3.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase3.1.xlsx)   |
+| FR 3.2           | Verify the system's response when attempting to select an unavailable destination option.            | Automated UI testing           | [Test Case3.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase3.2.xlsx)    |
+| FR 4.1           | Complete a destination search with valid criteria        | Automated UI testing           | [Test Case4.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase4.1.xlsx)   |
 
 
 ### **Completed (Has tests but needs more tests or fixes)**
 - Display flight details and schedules in a calendar view to aid in planning.
 - Ensure a clean and intuitive user interface for seamless navigation and flight management.
+
+| **Requirement**  | **Test Case Description**                                    | **Test Type**          | **Test Source** |
+|------------------|------------------------------------------------------------- |------------------------|-----------------|
+| FR 5.1           | View calendar for a selected week or month                   | Unit testing           | [Test Case5.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.1.xlsx)    |
+| FR 5.2           | View calendar when no flight schedules available             | Unit testing           | [Test Case5.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.2.xlsx)    |
+| FR 5.3           | View calendar with a large number of scheduled entries       | Unit testing           | [Test Case5.3](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.3.xlsx)   |
 
 ### **Completed (Untestable)**
 - Offer detailed flight guides for exploring destinations and airlines.
