@@ -16,14 +16,14 @@
 
 
 ### **Completed (Has tests but needs more tests or fixes)**
-- Display flight details and schedules in a calendar view to aid in planning.
+- Offer search and filter functionality for flight options.
 - Ensure a clean and intuitive user interface for seamless navigation and flight management.
 
 | **Requirement**  | **Test Case Description**                                    | **Test Type**          | **Test Source** |
 |------------------|------------------------------------------------------------- |------------------------|-----------------|
-| FR 5.1           | View calendar for a selected week or month                   | Unit testing           | [Test Case5.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.1.xlsx)    |
-| FR 5.2           | View calendar when no flight schedules available             | Unit testing           | [Test Case5.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.2.xlsx)    |
-| FR 5.3           | View calendar with a large number of scheduled entries       | Unit testing           | [Test Case5.3](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase5.3.xlsx)   |
+| FR 6.1           | Interact with UI elements to complete a registration and search and filter functionality | Unit testing   | [Test Case6.1](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase6.1.xlsx)    |
+| FR 6.2           | Handle cases where UI elements fail to respond          | Unit testing           | [Test Case6.2](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase6.2.xlsx)    |
+| FR 6.3           | Test UI responsiveness on uncommon screen resolutions      | Unit testing           | [Test Case6.3](https://github.com/srikarmiriyala/GDPProject-02/blob/main/test-cases/TestCase6.3.xlsx)   |
 
 ### **Completed (Untestable)**
 - Offer detailed flight guides for exploring destinations and airlines.
@@ -35,4 +35,4 @@
 - Facilitate real-time booking for flights through integration with airline APIs and confirm payment.
 
 ### **Uncompleted**
-- Offer search and filter functionality for flight options.
+- Display flight details and schedules in a calendar view to aid in planning.
